@@ -43,6 +43,7 @@ const I18N = {
     phNome:      "Nome",
     phEmail:     "Email",
     phTel:       "WhatsApp / telemóvel",
+    phTelOpc:    "WhatsApp / telemóvel (opcional)",
     phMsg:       "Mensagem (opcional)",
     lblNome:     "Nome",
     lblEmail:    "Email",
@@ -405,7 +406,7 @@ const I18N = {
     ctaComparar:"Compare properties", stickyDossier:"Request dossier",
     btnVideo:"▶ Watch video", btnGaleria:"View gallery", btnEnviarPedido:"Send request",
 
-    phNome:"Name", phEmail:"Email", phTel:"WhatsApp / phone", phMsg:"Message (optional)",
+    phNome:"Name", phEmail:"Email", phTel:"WhatsApp / phone", phTelOpc:"WhatsApp / phone (optional)", phMsg:"Message (optional)",
     lblNome:"Name", lblEmail:"Email", lblTel:"Phone / WhatsApp", lblImovel:"Property of interest",
     lblObjetivo:"Purpose", lblPrazo:"Decision timeline", lblFin:"Financing", lblPedido:"Request", lblMsg:"Message (optional)",
     optSelecione:"Select", optSelImovel:"Select the property", optPedido:"Request",
@@ -739,7 +740,7 @@ const I18N = {
     ctaComparar:"Comparar inmuebles", stickyDossier:"Recibir dossier",
     btnVideo:"▶ Ver vídeo", btnGaleria:"Ver galería", btnEnviarPedido:"Enviar solicitud",
 
-    phNome:"Nombre", phEmail:"Email", phTel:"WhatsApp / teléfono", phMsg:"Mensaje (opcional)",
+    phNome:"Nombre", phEmail:"Email", phTel:"WhatsApp / teléfono", phTelOpc:"WhatsApp / teléfono (opcional)", phMsg:"Mensaje (opcional)",
     lblNome:"Nombre", lblEmail:"Email", lblTel:"Teléfono / WhatsApp", lblImovel:"Inmueble de interés",
     lblObjetivo:"Objetivo", lblPrazo:"Plazo de decisión", lblFin:"Financiación", lblPedido:"Solicitud", lblMsg:"Mensaje (opcional)",
     optSelecione:"Seleccione", optSelImovel:"Seleccione el inmueble", optPedido:"Solicitud",

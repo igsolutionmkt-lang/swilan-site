@@ -200,7 +200,9 @@ function initImovelForm(origemLabel) {
     if (rgpd && !rgpd.checked) { showErr(t('formRgpdErro')); return; }
 
     // campos obrigatórios
-    const req = { nome:t('lblNome'), email:t('lblEmail'), telefone:t('lblTel'), imovel:t('lblImovel'), pedido:t('lblPedido') };
+    // O telefone é opcional: o HTML não o marca como required e exigi-lo aqui
+    // bloqueava envios sem o utilizador perceber porquê.
+    const req = { nome:t('lblNome'), email:t('lblEmail'), imovel:t('lblImovel'), pedido:t('lblPedido') };
     for (const k in req) {
       const fld = form.querySelector(`[name="${k}"]`);
       if (fld && !String(fld.value).trim()) { showErr(`${t('formPreencha')}${req[k]}.`); if (fld.focus) fld.focus(); return; }

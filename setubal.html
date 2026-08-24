@@ -213,36 +213,9 @@
       <form id="contact-form" class="reveal" novalidate style="display:flex;flex-direction:column;gap:.85rem;">
         <input type="text"  name="nome"     class="form-input-dark" placeholder="Nome" data-ph="phNome" required/>
         <input type="email" name="email"    class="form-input-dark" placeholder="Email" data-ph="phEmail" required/>
-        <input type="tel"   name="telefone" class="form-input-dark" placeholder="WhatsApp / telemóvel" data-ph="phTel"/>
-        <select name="objetivo" class="form-input-dark" style="cursor:pointer;appearance:none;">
-          <option value="" data-i18n="optSelecione">Selecione</option>
-          <option value="Habitação própria" data-i18n="obj1">Habitação própria</option>
-          <option value="Segunda habitação" data-i18n="obj2">Segunda habitação</option>
-          <option value="Investimento patrimonial" data-i18n="obj3">Investimento patrimonial</option>
-          <option value="Compra para revenda" data-i18n="obj4">Compra para revenda</option>
-          <option value="Ainda estou a analisar" data-i18n="obj5">Ainda estou a analisar</option>
-        </select>
-        <select name="prazo" class="form-input-dark" style="cursor:pointer;appearance:none;">
-          <option value="" data-i18n="optPrazo0">Prazo de decisão</option>
-          <option value="Imediato" data-i18n="prz1">Imediato</option>
-          <option value="Até 30 dias" data-i18n="prz2">Até 30 dias</option>
-          <option value="3 a 6 meses" data-i18n="prz3">3 a 6 meses</option>
-          <option value="Apenas a recolher informação" data-i18n="prz4">Apenas a recolher informação</option>
-        </select>
-        <select name="financiamento" class="form-input-dark" style="cursor:pointer;appearance:none;">
-          <option value="" data-i18n="optFin0">Financiamento</option>
-          <option value="Compra sem financiamento" data-i18n="fin1">Compra sem financiamento</option>
-          <option value="Financiamento aprovado" data-i18n="fin2">Financiamento aprovado</option>
-          <option value="Financiamento em análise" data-i18n="fin3">Financiamento em análise</option>
-          <option value="Ainda não sei" data-i18n="fin4">Ainda não sei</option>
-        </select>
+        <input type="tel"   name="telefone" class="form-input-dark" placeholder="WhatsApp / telemóvel (opcional)" data-ph="phTelOpc"/>
         <input type="hidden" name="imovel" value="setubal-t3"/>
-        <select name="pedido" class="form-input-dark" style="cursor:pointer;appearance:none;">
-          <option value="" data-i18n="optPedido">Pedido</option>
-          <option value="Receber dossier" data-i18n="ped1">Receber dossier</option>
-          <option value="Agendar visita" data-i18n="ped2">Agendar visita</option>
-          <option value="Falar com responsável" data-i18n="ped3">Falar com responsável</option>
-        </select>
+        <input type="hidden" name="pedido" value="Receber dossier"/>
         <textarea name="mensagem" rows="3" class="form-input-dark" placeholder="Mensagem (opcional)" data-ph="phMsg" style="resize:none;"></textarea>
         <input type="text" name="website" tabindex="-1" autocomplete="off" style="display:none;position:absolute;left:-9999px"/>
         <div class="rgpd-row" style="color:rgba(247,243,236,.7);margin:.2rem 0;"><input id="f-rgpd" type="checkbox" name="rgpd" required/><label for="f-rgpd"><span data-i18n="rgpd1">Li e aceito a </span><a href="politica-privacidade.html" style="color:var(--gold);"><span data-i18n="rgpd2">Política de Privacidade</span></a>.</label></div>
