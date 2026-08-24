@@ -42,6 +42,8 @@ const I18N = {
     // ── Formulários (comuns) ──────────────────
     phNome:      "Nome",
     phEmail:     "Email",
+    stMetaTitle: "Penthouse T3 nova a estrear em Setúbal | SWILAN",
+    stMetaDesc:  "Penthouse T3 nova a estrear em Setúbal, com terraço privativo, varanda ampla, garagem, certificado energético A e visitas privadas mediante pedido.",
     phTel:       "WhatsApp / telemóvel",
     phTelOpc:    "WhatsApp / telemóvel (opcional)",
     phMsg:       "Mensagem (opcional)",
@@ -406,6 +408,8 @@ const I18N = {
     ctaComparar:"Compare properties", stickyDossier:"Request dossier",
     btnVideo:"▶ Watch video", btnGaleria:"View gallery", btnEnviarPedido:"Send request",
 
+    stMetaTitle:"Brand-New T3 Penthouse for Sale in Setúbal, Portugal | SWILAN",
+    stMetaDesc:"Brand-new T3 penthouse in Setúbal, Portugal: 154 m2 net area, private terrace, wide balcony, garage and energy certificate A. Private viewings on request.",
     phNome:"Name", phEmail:"Email", phTel:"WhatsApp / phone", phTelOpc:"WhatsApp / phone (optional)", phMsg:"Message (optional)",
     lblNome:"Name", lblEmail:"Email", lblTel:"Phone / WhatsApp", lblImovel:"Property of interest",
     lblObjetivo:"Purpose", lblPrazo:"Decision timeline", lblFin:"Financing", lblPedido:"Request", lblMsg:"Message (optional)",
@@ -740,6 +744,8 @@ const I18N = {
     ctaComparar:"Comparar inmuebles", stickyDossier:"Recibir dossier",
     btnVideo:"▶ Ver vídeo", btnGaleria:"Ver galería", btnEnviarPedido:"Enviar solicitud",
 
+    stMetaTitle:"Ático T3 nuevo a estrenar en Setúbal, Portugal | SWILAN",
+    stMetaDesc:"Ático T3 nuevo a estrenar en Setúbal: 154 m2 útiles, terraza privada, balcón amplio, garaje y certificado energético A. Visitas privadas bajo petición.",
     phNome:"Nombre", phEmail:"Email", phTel:"WhatsApp / teléfono", phTelOpc:"WhatsApp / teléfono (opcional)", phMsg:"Mensaje (opcional)",
     lblNome:"Nombre", lblEmail:"Email", lblTel:"Teléfono / WhatsApp", lblImovel:"Inmueble de interés",
     lblObjetivo:"Objetivo", lblPrazo:"Plazo de decisión", lblFin:"Financiación", lblPedido:"Solicitud", lblMsg:"Mensaje (opcional)",

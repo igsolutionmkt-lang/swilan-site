@@ -332,6 +332,17 @@ function applyI18n() {
     const val = t(el.getAttribute('data-i18n-alt'));
     if (val) el.alt = val;
   });
+  // <title> e meta description: ficavam sempre em PT, mesmo com ?lang=en.
+  // O Google avalia a coerência entre o anúncio e a página de destino.
+  const titleEl = document.querySelector('title[data-i18n]');
+  if (titleEl) {
+    const val = t(titleEl.getAttribute('data-i18n'));
+    if (val) document.title = val;
+  }
+  document.querySelectorAll('meta[data-i18n]').forEach(el => {
+    const val = t(el.getAttribute('data-i18n'));
+    if (val) el.setAttribute('content', val);
+  });
 }
 
 function applyLangLinks() {
