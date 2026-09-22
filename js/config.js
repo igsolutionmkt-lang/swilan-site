@@ -13,7 +13,6 @@ const CONFIG = {
     setubal:  "Olá, tenho interesse na Penthouse T3 em Setúbal. Gostaria de receber o dossier completo e saber os próximos passos.",
     gaiaC:    "Olá, tenho interesse na Fração C em Gaia. Gostaria de receber o dossier completo.",
     gaiaD:    "Olá, tenho interesse na Fração D em Gaia. Gostaria de receber o dossier completo.",
-    quarteira:"Olá, tenho interesse no T1 em Quarteira. Gostaria de receber o dossier completo.",
     geral:    "Olá, vi o portfólio da SWILAN e gostaria de receber mais informações.",
   },
 
@@ -40,7 +39,7 @@ const CONFIG = {
     facebook:  "https://www.facebook.com/profile.php?id=61591876264849",
   },
 
-  // ── Portfólio (4 imóveis · 3 estados) ──────────────────────────
+  // ── Portfólio (3 imóveis · 2 estados) ──────────────────────────
   // estado: "pronto" | "construcao" | "lifestyle"
   imoveis: [
     {
@@ -106,25 +105,6 @@ const CONFIG = {
       entrega:   "Final de 2026",
       dossier:   true,
       url:       "gaia-d.html",
-    },
-    {
-      id:         "quarteira",
-      estado:     "lifestyle",
-      regiao:     "Algarve",
-      foto:       "assets/quarteira.jpg",
-      fotoAlt:    "T1 remodelado em Quarteira, Algarve, vista mar",
-      nome:       "Quarteira — T1 Algarve",
-      tipo:       "T1",
-      local:      "Quarteira · Algarve",
-      preco:      "310.000 €",
-      destaque:   "T1 remodelado · vista mar · 500 m da praia · Algarve lifestyle",
-      area:       "57 m²",
-      quartos:    "1",
-      wc:         "1",
-      certif:     "E",
-      entrega:    "Imediata",
-      dossier:    true,
-      url:        "quarteira.html",
     },
   ],
 };
