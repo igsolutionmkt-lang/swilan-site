@@ -251,16 +251,6 @@
       <div class="dcard-grid reveal">
 
         <div class="dcard">
-          <img src="assets/setubal.jpg" alt="Penthouse T3 em Setúbal" loading="lazy" width="400" height="180"/>
-          <div class="dcard-body">
-            <span class="dcard-badge pronto" data-i18n="bdgPronto">Pronto</span>
-            <h3 data-i18n="dsCardT1">Penthouse T3<br/>Setúbal</h3>
-            <p class="specs" data-i18n="dsSpecSet">154 m² · 3 quartos · Cert. A</p>
-            <a href="dossier.html?imovel=setubal-t3" class="btn btn-gold" style="width:100%;text-align:center;font-size:.75rem;padding:.7rem 1rem;" data-i18n="cardDossier">Receber dossier</a>
-          </div>
-        </div>
-
-        <div class="dcard">
           <img src="assets/gaia-c.jpg" alt="T2 Fração C Gaia" loading="lazy" width="400" height="180"/>
           <div class="dcard-body">
             <span class="dcard-badge construcao" data-i18n="estadoConstrucao">Entrega final 2026</span>
@@ -360,7 +350,6 @@
             <label class="field-label-d" for="d-imovel" data-i18n="lblImovel">Imóvel de interesse</label>
             <select id="d-imovel" name="imovel" class="form-input" required style="cursor:pointer;appearance:none;">
               <option value="" data-i18n="optSelImovel">Selecione o imóvel</option>
-              <option value="setubal-t3">Penthouse T3 — Setúbal</option>
               <option value="gaia-c">Gaia — Fração C</option>
               <option value="gaia-d">Gaia — Fração D</option>
               <option value="portfolio" data-i18n="optPortfolio">Portfólio completo</option>
@@ -442,7 +431,7 @@
     const waEl = document.getElementById('hero-wa');
     if (waEl) waEl.href = waUrl(t('waMsg'));
 
-    // Pré-seleção por query string (?imovel=setubal-t3)
+    // Pré-seleção por query string (?imovel=gaia-c)
     const params = new URLSearchParams(location.search);
     const iv = params.get('imovel');
     if (iv) {

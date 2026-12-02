@@ -10,7 +10,6 @@ const CONFIG = {
 
   // Mensagens WhatsApp por imóvel
   waMsgs: {
-    setubal:  "Olá, tenho interesse na Penthouse T3 em Setúbal. Gostaria de receber o dossier completo e saber os próximos passos.",
     gaiaC:    "Olá, tenho interesse na Fração C em Gaia. Gostaria de receber o dossier completo.",
     gaiaD:    "Olá, tenho interesse na Fração D em Gaia. Gostaria de receber o dossier completo.",
     geral:    "Olá, vi o portfólio da SWILAN e gostaria de receber mais informações.",
@@ -21,9 +20,7 @@ const CONFIG = {
 
   // Páginas de agradecimento por página (data-page) — usadas para medir
   // conversões de campanha. Só redireciona após envio confirmado pelo serviço.
-  obrigado: {
-    setubal: "obrigado-setubal.html",
-  },
+  obrigado: {},
 
   empresa: {
     nome:   "SWILAN",
@@ -39,29 +36,9 @@ const CONFIG = {
     facebook:  "https://www.facebook.com/profile.php?id=61591876264849",
   },
 
-  // ── Portfólio (3 imóveis · 2 estados) ──────────────────────────
+  // ── Portfólio (2 imóveis · Gaia) ──────────────────────────
   // estado: "pronto" | "construcao" | "lifestyle"
   imoveis: [
-    {
-      id:        "setubal",
-      estado:    "pronto",
-      regiao:    "Setúbal",
-      foto:      "assets/setubal.jpg",
-      fotoAlt:   "Apartamento T3 premium em Setúbal, piso elevado",
-      nome:      "Setúbal Panorama",
-      tipo:      "T3",
-      local:     "Setúbal",
-      preco:     "900.000 €",
-      destaque:  "T3 pronto · 2 lugares em box · arrecadação · visitas privadas",
-      area:      "154 m²",
-      quartos:   "3",
-      wc:        "3",
-      box:       "2",
-      certif:    "A",
-      entrega:   "Imediata",
-      dossier:   true,
-      url:       "setubal.html",
-    },
     {
       id:        "gaia-c",
       estado:    "construcao",

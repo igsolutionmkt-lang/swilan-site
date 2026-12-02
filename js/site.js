@@ -33,7 +33,6 @@ function renderNav(activePage) {
     <nav id="nav-links">
       <a href="${pageUrl('index.html')}"    ${A('index')}>${t('navInicio')}</a>
       <a href="${pageUrl('imoveis.html')}"  ${portfolioActive ? 'class="active"':''}>${t('navPortfolio')}</a>
-      <a href="${pageUrl('setubal.html')}"  ${A('setubal')}>${t('navSetubal')}</a>
       <a href="${pageUrl('gaia.html')}"     ${['gaia','gaia-c','gaia-d'].includes(activePage)?'class="active"':''}>${t('navGaia')}</a>
       <a href="${pageUrl('sobre.html')}"    ${A('sobre')}>${t('navSobre')}</a>
       <a href="${pageUrl('processo.html')}" ${A('processo')}>${t('navProcesso')}</a>
@@ -219,7 +218,7 @@ function initImovelForm(origemLabel) {
     data.consentimento = rgpd ? rgpd.checked : null;
 
     // tags automáticas
-    const tagMap = { 'setubal-t3':['Setúbal','Pronto para venda'], 'gaia-c':['Gaia C','Entrega 2026'], 'gaia-d':['Gaia D','Entrega 2026'] };
+    const tagMap = { 'gaia-c':['Gaia C','Entrega 2026'], 'gaia-d':['Gaia D','Entrega 2026'] };
     let tags = (tagMap[data.imovel] || ['Geral']).slice();
     const objT = { 'Habitação própria':'Habitação própria', 'Segunda habitação':'Segunda habitação', 'Investimento patrimonial':'Investidor', 'Compra para revenda':'Investidor' };
     if (objT[data.objetivo]) tags.push(objT[data.objetivo]);
@@ -228,7 +227,7 @@ function initImovelForm(origemLabel) {
     data.tags = tags.join(', ');
 
     // Resumo formatado (HTML) — pronto a usar no corpo do email de notificação
-    const nomes = { 'setubal-t3':'Penthouse T3 — Setúbal', 'gaia-c':'Gaia — Fração C', 'gaia-d':'Gaia — Fração D', 'portfolio':'Portfólio completo' };
+    const nomes = { 'gaia-c':'Gaia — Fração C', 'gaia-d':'Gaia — Fração D', 'portfolio':'Portfólio completo' };
     data.resumo =
       '<b>Nome:</b> ' + (data.nome || '—') + '<br>' +
       '<b>Email:</b> ' + (data.email || '—') + '<br>' +
@@ -346,7 +345,7 @@ function applyI18n() {
 
 function applyLangLinks() {
   if (!CONFIG.langAtivo) return;
-  const pages = ['index.html','imoveis.html','setubal.html','gaia.html','contacto.html','sobre.html','processo.html','portfolio.html','gaia-c.html','gaia-d.html','dossier.html'];
+  const pages = ['index.html','imoveis.html','gaia.html','contacto.html','sobre.html','processo.html','portfolio.html','gaia-c.html','gaia-d.html','dossier.html'];
   pages.forEach(page => document.querySelectorAll(`[href="${page}"]`).forEach(a => { a.href = pageUrl(page); }));
 }
 
