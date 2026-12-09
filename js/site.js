@@ -346,7 +346,7 @@ function applyI18n() {
 
 function applyLangLinks() {
   if (!CONFIG.langAtivo) return;
-  const pages = ['index.html','imoveis.html','gaia.html','contacto.html','sobre.html','processo.html','portfolio.html','gaia-c.html','gaia-d.html','axis-t0.html','axis-t1.html','dossier.html'];
+  const pages = ['index.html','imoveis.html','gaia.html','contacto.html','sobre.html','processo.html','portfolio.html','gaia-c.html','gaia-d.html','axis-t0.html','axis-t1.html','dossier.html','faq.html'];
   pages.forEach(page => document.querySelectorAll(`[href="${page}"]`).forEach(a => { a.href = pageUrl(page); }));
 }
 
@@ -380,6 +380,7 @@ document.addEventListener('DOMContentLoaded', () => {
   renderFounderCard();
   applyI18n();
   applyLangLinks();
+  document.querySelectorAll('[data-brochura]').forEach(a => { a.href = `assets/swilan-brochura-${getLang()==='pt'?'pt':'en'}.pdf`; });
   renderConsentBanner();
   if (document.getElementById('cards-home'))    renderCards('cards-home', 4);
   if (document.getElementById('cards-imoveis')) renderCards('cards-imoveis');
