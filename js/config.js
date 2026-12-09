@@ -56,7 +56,7 @@ const CONFIG = {
       areaPriv:  "102 m²",
       terraco:   "136 m²",
       quartos:   "2",
-      wc:        "2",
+      wc:        "3",
       box:       "2",
       certif:    "A",
       entrega:   "Final de 2026",
