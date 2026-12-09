@@ -111,7 +111,7 @@
         <h2 data-i18n="gdPlantaH2">Planta da Fração D</h2>
         <span class="gold-line"></span>
       </div>
-      <img class="reveal" src="assets/gaia-planta-d.png"
+      <img class="reveal" src="assets/gaia-planta-d-web.jpg"
         alt="Planta Fração D — T2 com terraço 203m², Gaia"
         style="width:100%;max-width:700px;display:block;margin:2rem auto 0;"
         loading="lazy"/>
@@ -267,11 +267,11 @@
   <script>
   document.addEventListener('DOMContentLoaded', () => {
     const gal = document.getElementById('gal'); let html='';
-    [1,2,3,4,5,6,7,8].forEach((i,k)=>{ const n=String(i).padStart(2,'0'); html += `<img src="assets/gaia-d-${n}.jpg" alt="Fração D — imagem ${k+1}" loading="lazy" data-idx="${k}"/>`; });
+    [1,2,3,4,5,6,7,8].forEach((i,k)=>{ const n=String(i).padStart(2,'0'); html += `<img src="assets/thumbs/gaia-d-${n}.jpg" data-full="assets/gaia-d-${n}.jpg" alt="Fração D — imagem ${k+1}" loading="lazy" data-idx="${k}"/>`; });
     gal.innerHTML = html;
     const u = waUrl(t('waGaiaD'));
     ['hero-wa','form-wa','wa-float'].forEach(id => { const el=document.getElementById(id); if(el) el.href=u; });
-    const imgs = Array.from(document.querySelectorAll('.gallery-grid img')).map(i=>i.src);
+    const imgs = Array.from(document.querySelectorAll('.gallery-grid img')).map(i=>i.dataset.full||i.src);
     let cur=0; const lb=document.getElementById('lightbox'), li=document.getElementById('lightbox-img');
     function op(i){cur=i;li.src=imgs[i];lb.classList.add('open');document.body.style.overflow='hidden';}
     function cl(){lb.classList.remove('open');document.body.style.overflow='';}

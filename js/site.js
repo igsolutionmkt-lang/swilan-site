@@ -28,13 +28,12 @@ function renderNav(activePage) {
 
   document.getElementById('nav').innerHTML = `
     <a class="logo" href="${pageUrl('index.html')}" aria-label="SWILAN · Private Real Estate">
-      <img src="assets/logo-horizontal.png" alt="SWILAN — Private Real Estate"/>
+      <img src="assets/logo-nav.png" alt="SWILAN — Private Real Estate" width="126" height="42"/>
     </a>
     <nav id="nav-links">
       <a href="${pageUrl('index.html')}"    ${A('index')}>${t('navInicio')}</a>
       <a href="${pageUrl('imoveis.html')}"  ${portfolioActive ? 'class="active"':''}>${t('navPortfolio')}</a>
-      <a href="${pageUrl('gaia.html')}"     ${['gaia','gaia-c','gaia-d'].includes(activePage)?'class="active"':''}>${t('navGaia')}</a>
-      <a href="${pageUrl('axis-t0.html')}"  ${['axis-t0','axis-t1'].includes(activePage)?'class="active"':''}>${t('navAxis')}</a>
+      <a href="${pageUrl('gaia.html')}"     ${['gaia','gaia-c','gaia-d','axis-t0','axis-t1'].includes(activePage)?'class="active"':''}>${t('navGaia')}</a>
       <a href="${pageUrl('sobre.html')}"    ${A('sobre')}>${t('navSobre')}</a>
       <a href="${pageUrl('processo.html')}" ${A('processo')}>${t('navProcesso')}</a>
       <a href="${pageUrl('contacto.html')}" ${A('contacto')}>${t('navContacto')}</a>
@@ -58,7 +57,7 @@ function renderFooter() {
   const copyTxt = t('copy').replace(/©\s*\d{0,4}\s*/, `© ${year} `);
   const linksHtml = links.map((l,i) => `<a href="${pageUrl(hrefs[i])}">${l}</a>`).join('');
   document.getElementById('footer').innerHTML = `
-    <div class="logo"><img src="assets/logo-horizontal.png" alt="SWILAN — Private Real Estate"/></div>
+    <div class="logo"><img src="assets/logo-nav.png" alt="SWILAN — Private Real Estate" loading="lazy"/></div>
     <div class="sub">${CONFIG.empresa.razao} · NIF ${CONFIG.empresa.nif}</div>
     <div class="sub" style="margin-top:.3rem">${CONFIG.empresa.morada}</div>
     <div class="links">${linksHtml}</div>
@@ -309,7 +308,7 @@ function renderFounderCard() {
     const card = document.createElement('div');
     card.className = 'founder-card';
     card.innerHTML = `
-      <img src="assets/proprietaria.jpg" data-i18n-alt="sbPropAlt" alt="" width="72" height="72" loading="lazy" decoding="async"/>
+      <img src="assets/proprietaria-mini.jpg" data-i18n-alt="sbPropAlt" alt="" width="72" height="72" loading="lazy" decoding="async"/>
       <div>
         <p class="founder-card-nome" data-i18n="sbPropAssin">Swilan Cuénod</p>
         <p class="founder-card-cargo" data-i18n="sbPropCargo">Fundadora</p>
