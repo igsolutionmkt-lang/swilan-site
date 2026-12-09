@@ -12,6 +12,8 @@ const CONFIG = {
   waMsgs: {
     gaiaC:    "Olá, tenho interesse na Fração C em Gaia. Gostaria de receber o dossier completo.",
     gaiaD:    "Olá, tenho interesse na Fração D em Gaia. Gostaria de receber o dossier completo.",
+    axisT0:   "Olá, tenho interesse no Estúdio T0 do Áxis Residencial, em Gaia. Gostaria de receber o dossier completo.",
+    axisT1:   "Olá, tenho interesse no Apartamento T1 do Áxis Residencial, em Gaia. Gostaria de receber o dossier completo.",
     geral:    "Olá, vi o portfólio da SWILAN e gostaria de receber mais informações.",
   },
 
@@ -36,8 +38,8 @@ const CONFIG = {
     facebook:  "https://www.facebook.com/profile.php?id=61591876264849",
   },
 
-  // ── Portfólio (2 imóveis · Gaia) ──────────────────────────
-  // estado: "pronto" | "construcao" | "lifestyle"
+  // ── Portfólio (4 imóveis · Gaia) ──────────────────────────
+  // estado: "pronto" | "construcao" | "obra" (entrega 2027) | "lifestyle"
   imoveis: [
     {
       id:        "gaia-c",
@@ -82,6 +84,39 @@ const CONFIG = {
       entrega:   "Final de 2026",
       dossier:   true,
       url:       "gaia-d.html",
+    },
+    {
+      id:        "axis-t0",
+      estado:    "obra",
+      regiao:    "Gaia",
+      foto:      "assets/axis-t0.jpg",
+      fotoAlt:   "Estúdio T0, Áxis Residencial, Vila Nova de Gaia",
+      nome:      "Áxis — Estúdio T0",
+      tipo:      "T0",
+      local:     "Rua de Vera Cruz · Vila Nova de Gaia",
+      preco:     "Sob consulta",
+      destaque:  "Entrega prevista abril 2027 · 32,90 m² · edifício de 1930 reabilitado",
+      area:      "32,90 m²",
+      entrega:   "Abril de 2027",
+      dossier:   true,
+      url:       "axis-t0.html",
+    },
+    {
+      id:        "axis-t1",
+      estado:    "obra",
+      regiao:    "Gaia",
+      foto:      "assets/axis-t1.jpg",
+      fotoAlt:   "Apartamento T1, Áxis Residencial, Vila Nova de Gaia",
+      nome:      "Áxis — Apartamento T1",
+      tipo:      "T1",
+      local:     "Rua de Vera Cruz · Vila Nova de Gaia",
+      preco:     "Sob consulta",
+      destaque:  "Entrega prevista abril 2027 · 32,30 m² · quarto de casal e escritório",
+      area:      "32,30 m²",
+      quartos:   "1",
+      entrega:   "Abril de 2027",
+      dossier:   true,
+      url:       "axis-t1.html",
     },
   ],
 };

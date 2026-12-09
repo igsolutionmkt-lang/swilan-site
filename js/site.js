@@ -34,6 +34,7 @@ function renderNav(activePage) {
       <a href="${pageUrl('index.html')}"    ${A('index')}>${t('navInicio')}</a>
       <a href="${pageUrl('imoveis.html')}"  ${portfolioActive ? 'class="active"':''}>${t('navPortfolio')}</a>
       <a href="${pageUrl('gaia.html')}"     ${['gaia','gaia-c','gaia-d'].includes(activePage)?'class="active"':''}>${t('navGaia')}</a>
+      <a href="${pageUrl('axis-t0.html')}"  ${['axis-t0','axis-t1'].includes(activePage)?'class="active"':''}>${t('navAxis')}</a>
       <a href="${pageUrl('sobre.html')}"    ${A('sobre')}>${t('navSobre')}</a>
       <a href="${pageUrl('processo.html')}" ${A('processo')}>${t('navProcesso')}</a>
       <a href="${pageUrl('contacto.html')}" ${A('contacto')}>${t('navContacto')}</a>
@@ -123,6 +124,7 @@ function initReveal() {
 function estadoBadge(estado) {
   if (estado === 'pronto')     return `<span class="state state-pronto">${t('estadoPronto')}</span>`;
   if (estado === 'construcao') return `<span class="state state-soon">${t('estadoConstrucao')}</span>`;
+  if (estado === 'obra')       return `<span class="state state-soon">${t('estadoObra')}</span>`;
   return `<span class="state state-life">${t('estadoLifestyle')}</span>`;
 }
 
@@ -146,7 +148,7 @@ function renderCards(containerId, limit, filterFn) {
         <h3 class="pcard-name">${im.nome}</h3>
         <p class="pcard-highlight">${im.destaque}</p>
         <div class="pcard-foot">
-          <span class="pcard-price">${im.preco}</span>
+          <span class="pcard-price">${im.preco === 'Sob consulta' ? t('shSobConsulta') : im.preco}</span>
           <a href="${pageUrl(im.url)}" class="pcard-cta">${t('cardVer')} →</a>
         </div>
       </div>
@@ -218,7 +220,7 @@ function initImovelForm(origemLabel) {
     data.consentimento = rgpd ? rgpd.checked : null;
 
     // tags automáticas
-    const tagMap = { 'gaia-c':['Gaia C','Entrega 2026'], 'gaia-d':['Gaia D','Entrega 2026'] };
+    const tagMap = { 'gaia-c':['Gaia C','Entrega 2026'], 'gaia-d':['Gaia D','Entrega 2026'], 'axis-t0':['Áxis T0','Entrega 2027'], 'axis-t1':['Áxis T1','Entrega 2027'] };
     let tags = (tagMap[data.imovel] || ['Geral']).slice();
     const objT = { 'Habitação própria':'Habitação própria', 'Segunda habitação':'Segunda habitação', 'Investimento patrimonial':'Investidor', 'Compra para revenda':'Investidor' };
     if (objT[data.objetivo]) tags.push(objT[data.objetivo]);
@@ -227,7 +229,7 @@ function initImovelForm(origemLabel) {
     data.tags = tags.join(', ');
 
     // Resumo formatado (HTML) — pronto a usar no corpo do email de notificação
-    const nomes = { 'gaia-c':'Gaia — Fração C', 'gaia-d':'Gaia — Fração D', 'portfolio':'Portfólio completo' };
+    const nomes = { 'gaia-c':'Gaia — Fração C', 'gaia-d':'Gaia — Fração D', 'axis-t0':'Áxis — Estúdio T0', 'axis-t1':'Áxis — Apartamento T1', 'portfolio':'Portfólio completo' };
     data.resumo =
       '<b>Nome:</b> ' + (data.nome || '—') + '<br>' +
       '<b>Email:</b> ' + (data.email || '—') + '<br>' +
@@ -345,7 +347,7 @@ function applyI18n() {
 
 function applyLangLinks() {
   if (!CONFIG.langAtivo) return;
-  const pages = ['index.html','imoveis.html','gaia.html','contacto.html','sobre.html','processo.html','portfolio.html','gaia-c.html','gaia-d.html','dossier.html'];
+  const pages = ['index.html','imoveis.html','gaia.html','contacto.html','sobre.html','processo.html','portfolio.html','gaia-c.html','gaia-d.html','axis-t0.html','axis-t1.html','dossier.html'];
   pages.forEach(page => document.querySelectorAll(`[href="${page}"]`).forEach(a => { a.href = pageUrl(page); }));
 }
 
