@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <!-- Consent Mode v2 + Google tag (gtag.js) — Google Ads AW-18330422032 -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    // Por omissão TUDO negado (RGPD/EEE). Só é libertado após consentimento.
+    gtag('consent','default',{
+      ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied',
+      analytics_storage:'denied', wait_for_update:500
+    });
+    try{
+      if (localStorage.getItem('swilan_consent') === 'granted') {
+        gtag('consent','update',{
+          ad_storage:'granted', ad_user_data:'granted',
+          ad_personalization:'granted', analytics_storage:'granted'
+        });
+      }
+    }catch(e){}
+    gtag('js', new Date());
+    gtag('config','AW-18330422032');
+    gtag('config','G-0YQWDDR1W9');   // Google Analytics 4
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18330422032"></script>
+
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#0E1C2B"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"/>
+  <link rel="icon" href="favicon.ico" sizes="any"/>
+  <link rel="apple-touch-icon" href="apple-touch-icon.png"/>
+  <title>Raízes — Estúdio T0 em Fânzeres, Gondomar | SWILAN</title>
+  <meta name="description" content="Dois T0 de 38 m² com varanda de 4,80 m² no Raízes, condomínio fechado com piscina, ginásio e pátio em Fânzeres, Gondomar. Metro a cerca de 200 m."/>
+  <meta name="keywords" content="T0 Gondomar, T0 Fânzeres, Raízes Alfa Investments, apartamento novo Gondomar, T0 com varanda"/>
+  <link rel="canonical" href="https://swilan.com/raizes-t0.html"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://swilan.com/raizes-t0.html"/>
+  <meta property="og:title" content="Raízes — Estúdio T0 | Fânzeres, Gondomar"/>
+  <meta property="og:description" content="Dois T0 de 38 m² com varanda de 4,80 m² no Raízes, condomínio fechado com piscina, ginásio e pátio em Fânzeres, Gondomar. Metro a cerca de 200 m."/>
+  <meta property="og:image" content="https://swilan.com/assets/raizes-t0.jpg"/>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "RealEstateListing", "name": "Raízes — Estúdio T0, Fânzeres, Gondomar", "description": "Dois T0 de 38 m² com varanda de 4,80 m² no Raízes, condomínio fechado com piscina, ginásio e pátio em Fânzeres, Gondomar. Metro a cerca de 200 m.", "url": "https://swilan.com/raizes-t0.html", "image": "https://swilan.com/assets/raizes-t0.jpg", "numberOfRooms": 1, "address": {"@type": "PostalAddress", "streetAddress": "Rua de Manariz", "addressLocality": "Fânzeres, Gondomar", "addressCountry": "PT"}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    #ihero{position:relative;height:86svh;min-height:520px;overflow:hidden;display:flex;align-items:flex-end;}
+    #ihero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+    #ihero .ov{position:absolute;inset:0;background:linear-gradient(165deg,rgba(14,28,43,.72) 0%,rgba(14,28,43,.55) 45%,rgba(14,28,43,.92) 100%);}
+    #ihero .c{position:relative;z-index:2;padding:0 2rem 3.5rem;max-width:1100px;margin:0 auto;width:100%;}
+    .istate{display:inline-block;background:rgba(14,28,43,.82);color:var(--gold);border:1px solid rgba(190,159,98,.55);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;padding:.42rem 1rem;font-weight:500;margin-bottom:1.2rem;}
+    #ihero h1{font-family:'Cormorant Garamond',serif;color:var(--cream);font-size:clamp(2.2rem,5vw,4.2rem);font-weight:300;line-height:1.06;}
+    #ihero .sub{color:rgba(247,243,236,.78);font-size:1.05rem;max-width:620px;margin-top:1rem;line-height:1.6;}
+    #ihero .price{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:clamp(1.6rem,3vw,2.2rem);font-weight:300;margin-top:.8rem;}
+    .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);}
+    @media(max-width:640px){.metrics{grid-template-columns:repeat(2,1fr);}}
+    .metric{background:#fff;padding:1.6rem 1rem;text-align:center;}
+    .metric .v{font-family:'Cormorant Garamond',serif;font-size:1.55rem;color:var(--navy);line-height:1.1;}
+    .metric .k{font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;opacity:.6;margin-top:.3rem;}
+    .gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;}
+    @media(min-width:768px){.gallery-grid{grid-template-columns:repeat(4,1fr);}}
+    .gallery-grid img{width:100%;height:200px;object-fit:cover;cursor:pointer;transition:transform .3s;}
+    .gallery-grid img:hover{transform:scale(1.03);}
+    #lightbox{display:none;position:fixed;inset:0;z-index:10000;background:rgba(14,28,43,.96);align-items:center;justify-content:center;}
+    #lightbox.open{display:flex;}
+    #lightbox img{max-width:92vw;max-height:88vh;object-fit:contain;border:1px solid rgba(190,159,98,.3);}
+    #lightbox-close{position:absolute;top:20px;right:24px;color:var(--gold);font-size:2rem;cursor:pointer;}
+    #lightbox-prev,#lightbox-next{position:absolute;top:50%;transform:translateY(-50%);color:var(--gold);font-size:2rem;cursor:pointer;padding:0 16px;background:rgba(14,28,43,.6);}
+    #lightbox-prev{left:8px;}#lightbox-next{right:8px;}
+    #form-msg{display:none;margin-top:1rem;font-size:.88rem;}
+    .form-input-dark{width:100%;padding:.8rem 1rem;border:1px solid rgba(190,159,98,.25);background:rgba(255,255,255,.06);font-family:'Jost',sans-serif;font-size:.9rem;color:var(--cream);outline:none;}
+    .form-input-dark:focus{border-color:var(--gold);}.form-input-dark::placeholder{color:rgba(247,243,236,.35);}
+  </style>
+</head>
+<body data-page="raizes-t0">
+  <nav id="nav"></nav>
+
+  <section id="ihero">
+    <img src="assets/raizes-t0.jpg" alt="Raízes — Estúdio T0, Fânzeres, Gondomar" loading="eager" fetchpriority="high"/>
+    <div class="ov"></div>
+    <div class="c">
+      <span class="istate" data-i18n="rzIstate">Fânzeres, Gondomar · Em projeto</span>
+      <h1 data-i18n="r0H1">Raízes —<br/>Estúdio T0</h1>
+      <p class="sub" data-i18n="r0Sub">Dois T0 iguais, nos pisos 2 e 3: 38 m² e varanda de 4,80 m², num condomínio fechado com piscina, ginásio e pátio ajardinado.</p>
+      <p class="price" data-i18n="shSobConsulta">Sob consulta</p>
+      <div class="btn-row" style="margin-top:1.6rem;">
+        <a id="hero-wa" href="#" target="_blank" rel="noopener" class="btn btn-gold" data-i18n="ctaLista">Entrar na lista privada de interessados</a>
+        <a href="#galeria" class="btn btn-ghost" data-i18n="btnGaleria">Ver galeria</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-bottom:0;">
+    <div class="section-inner" style="max-width:1000px;">
+      <div class="metrics reveal">
+        <div class="metric"><div class="v">T0</div><div class="k" data-i18n="mTipologia">Tipologia</div></div>
+        <div class="metric"><div class="v">38 m²</div><div class="k" data-i18n="mArea">Área</div></div>
+        <div class="metric"><div class="v">4,80 m²</div><div class="k" data-i18n="mVaranda">Varanda</div></div>
+        <div class="metric"><div class="v">2030</div><div class="k" data-i18n="mEscrituraPrev">Escritura prevista</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--sand);padding:3.5rem 2rem;">
+    <div class="section-inner" style="max-width:900px;">
+      <div class="section-title reveal" style="text-align:center;">
+        <span class="eyebrow" data-i18n="shPlanta">Planta</span>
+        <h2 data-i18n="r0PlantaH2">Planta do Estúdio T0</h2>
+        <span class="gold-line"></span>
+      </div>
+      <img class="reveal" src="assets/raizes-planta-t0.jpg"
+        alt="Planta — Raízes Estúdio T0"
+        style="width:100%;max-width:620px;display:block;margin:2rem auto 0;"
+        loading="lazy"/>
+      <p class="reveal" data-i18n="rzPlantaNote" style="text-align:center;font-size:.78rem;opacity:.5;margin-top:1rem;letter-spacing:.1em;">Planta do promotor. Áreas e configuração final sujeitas a confirmação documental.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-inner" style="max-width:760px;">
+      <div class="reveal" style="margin-bottom:3rem;">
+        <span class="eyebrow" data-i18n="shOApartamento">O apartamento</span>
+        <h2 style="font-size:clamp(1.8rem,3.5vw,2.6rem);margin-bottom:1rem;" data-i18n="r0ApH2">Um T0 com varanda, num condomínio com piscina</h2>
+        <p style="opacity:.78;line-height:1.85;font-size:.98rem;" data-i18n="r0ApP">38 m² com sala, cozinha e zona de dormir no mesmo espaço, casa de banho com duche e varanda de 4,80 m². Há duas frações iguais à venda: a A.2.16, no piso 2, e a A.3.16, no piso 3.</p>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow" data-i18n="shDistInterna">Distribuição interna</span>
+        <div class="trust-list" style="margin-top:1rem;">
+          <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="r0Dist1">Sala, cozinha e zona de dormir em open space</span></div>
+          <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="r0Dist2">Casa de banho com duche</span></div>
+          <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="r0Dist3">Varanda de 4,80 m²</span></div>
+          <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="r0Dist4">Área de 38 m²</span></div>
+          <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="r0Dist5">Frações A.2.16 (piso 2) e A.3.16 (piso 3)</span></div>
+          <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="rzDistEsc">Escritura prevista para o 2.º semestre de 2030</span></div>
+          <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="distDocs">Documentação disponível no dossier privado</span></div>
+        </div>
+      </div>
+      <div class="reveal" style="margin-top:2.5rem;">
+        <span class="eyebrow" data-i18n="rzEdEyebrow">O condomínio e a zona</span>
+        <div class="trust-list" style="margin-top:1rem;">
+          <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="rzEd1">Condomínio fechado</span></div>
+          <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="rzEd2">Piscina exterior, ginásio e pátio ajardinado</span></div>
+          <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="rzEd3">226 apartamentos em dois edifícios</span></div>
+          <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="rzEd4">Estacionamento para cada apartamento</span></div>
+          <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="rzEd5">Metro a cerca de 200 m</span></div>
+          <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="rzEd6">Promotor: Alfa Investments</span></div>
+        </div>
+        <p data-i18n="rzEdNota" style="font-size:.78rem;opacity:.5;margin-top:1rem;">Informação do promotor.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="galeria" style="background:var(--navy);padding:5rem 1.5rem;">
+    <div style="max-width:1200px;margin:0 auto;">
+      <div class="section-title reveal" style="text-align:center;">
+        <span class="eyebrow" data-i18n="r0GalEyebrow">Galeria · Estúdio T0</span>
+        <h2 style="color:var(--cream);" data-i18n="r0GalH2">Imagens do Estúdio T0</h2>
+        <span class="gold-line"></span>
+        <p style="color:rgba(247,243,236,.5);font-size:.82rem;margin-top:1rem;" data-i18n="shGalNote">Imagens ilustrativas · sujeitas a confirmação documental · clique para ampliar</p>
+      </div>
+      <div class="gallery-grid reveal" id="gal"></div>
+    </div>
+  </section>
+
+  <div id="lightbox" role="dialog" aria-modal="true">
+    <span id="lightbox-close">✕</span><span id="lightbox-prev">‹</span>
+    <img id="lightbox-img" src="" alt=""/><span id="lightbox-next">›</span>
+  </div>
+
+  <section id="mapa" class="section">
+    <div class="section-inner" style="max-width:900px;">
+      <div class="section-title reveal" style="text-align:center;">
+        <span class="eyebrow" data-i18n="shLocalizacao">Localização</span>
+        <h2 data-i18n="rzLocH2">Rua de Manariz, Fânzeres, Gondomar</h2>
+        <span class="gold-line"></span>
+      </div>
+      <div class="reveal bezel" style="overflow:hidden;height:360px;">
+        <iframe src="https://maps.google.com/maps?q=Rua+de+Manariz,+F%C3%A2nzeres,+Gondomar&z=15&output=embed" width="100%" height="100%" style="border:0;" loading="lazy" title="Localização Raízes" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--navy);padding:5rem 1.5rem;border-top:1px solid rgba(190,159,98,.15);">
+    <div style="max-width:640px;margin:0 auto;">
+      <div class="section-title reveal" style="text-align:center;">
+        <span class="eyebrow" data-i18n="shListaPrivada">Lista privada</span>
+        <h2 style="color:var(--cream);" data-i18n="r0FormH2">Receber dossier do Estúdio T0</h2>
+        <span class="gold-line"></span>
+        <p style="color:rgba(247,243,236,.55);font-size:.85rem;margin-top:1rem;" data-i18n="rzFormNote">Deixe o contacto e enviamos o dossier e as notícias da obra.</p>
+      </div>
+      <form id="contact-form" class="reveal" novalidate style="display:flex;flex-direction:column;gap:.85rem;">
+        <input type="text" name="nome" class="form-input-dark" placeholder="Nome" data-ph="phNome" required/>
+        <input type="email" name="email" class="form-input-dark" placeholder="Email" data-ph="phEmail" required/>
+        <input type="tel" name="telefone" class="form-input-dark" placeholder="WhatsApp / telemóvel" data-ph="phTel" required/>
+        <select name="objetivo" class="form-input-dark" style="cursor:pointer;appearance:none;">
+          <option value="" data-i18n="optSelecione">Selecione</option>
+          <option value="Habitação própria" data-i18n="obj1">Habitação própria</option>
+          <option value="Segunda habitação" data-i18n="obj2">Segunda habitação</option>
+          <option value="Investimento patrimonial" data-i18n="obj3">Investimento patrimonial</option>
+          <option value="Compra para revenda" data-i18n="obj4">Compra para revenda</option>
+          <option value="Ainda estou a analisar" data-i18n="obj5">Ainda estou a analisar</option>
+        </select>
+        <select name="prazo" class="form-input-dark" style="cursor:pointer;appearance:none;">
+          <option value="" data-i18n="optPrazo0">Prazo de decisão</option>
+          <option value="Imediato" data-i18n="prz1">Imediato</option>
+          <option value="Até 30 dias" data-i18n="prz2">Até 30 dias</option>
+          <option value="3 a 6 meses" data-i18n="prz3">3 a 6 meses</option>
+          <option value="Apenas a recolher informação" data-i18n="prz4">Apenas a recolher informação</option>
+        </select>
+        <select name="financiamento" class="form-input-dark" style="cursor:pointer;appearance:none;">
+          <option value="" data-i18n="optFin0">Financiamento</option>
+          <option value="Compra sem financiamento" data-i18n="fin1">Compra sem financiamento</option>
+          <option value="Financiamento aprovado" data-i18n="fin2">Financiamento aprovado</option>
+          <option value="Financiamento em análise" data-i18n="fin3">Financiamento em análise</option>
+          <option value="Ainda não sei" data-i18n="fin4">Ainda não sei</option>
+        </select>
+        <input type="hidden" name="imovel" value="raizes-t0"/>
+        <select name="pedido" class="form-input-dark" style="cursor:pointer;appearance:none;">
+          <option value="" data-i18n="optPedido">Pedido</option>
+          <option value="Receber dossier" data-i18n="ped1">Receber dossier</option>
+          <option value="Entrar na lista privada" data-i18n="ped4">Entrar na lista privada</option>
+          <option value="Receber atualizações da obra" data-i18n="ped5">Receber atualizações da obra</option>
+        </select>
+        <textarea name="mensagem" rows="3" class="form-input-dark" placeholder="Mensagem (opcional)" data-ph="phMsg" style="resize:none;"></textarea>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" style="display:none;position:absolute;left:-9999px"/>
+        <div class="rgpd-row" style="color:rgba(247,243,236,.7);margin:.2rem 0;"><input id="f-rgpd" type="checkbox" name="rgpd" required/><label for="f-rgpd"><span data-i18n="rgpd1">Li e aceito a </span><a href="politica-privacidade.html" style="color:var(--gold);"><span data-i18n="rgpd2">Política de Privacidade</span></a>.</label></div>
+        <button type="submit" class="btn btn-gold" style="width:100%;padding:1rem;" data-i18n="r0FormH2">Receber dossier do Estúdio T0</button>
+        <div id="form-msg"></div>
+      </form>
+      <div class="reveal" style="text-align:center;margin-top:2rem;">
+        <p style="color:rgba(247,243,236,.4);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:1rem;" data-i18n="waDirecto">ou fale diretamente</p>
+        <a id="form-wa" href="#" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.6rem;background:#25D366;color:#fff;padding:.85rem 2rem;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;">
+          <svg width="16" height="16" fill="white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.526 5.845L.057 23.886l6.187-1.452A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.81 9.81 0 01-5.007-1.372l-.36-.213-3.672.862.877-3.581-.234-.369A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+          <span data-i18n="ctaWa">Falar no WhatsApp</span>
+        </a>
+      </div>
+      <p style="text-align:center;margin-top:1.5rem;"><a href="raizes-t1.html" style="color:rgba(247,243,236,.55);font-size:.78rem;letter-spacing:.1em;" data-i18n="r0SeeOther">Ver também o Apartamento T1 →</a></p>
+    </div>
+  </section>
+
+  <footer id="footer"></footer>
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/site.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const gal = document.getElementById('gal'); let html='';
+    [].forEach((i,k)=>{ const n=String(i).padStart(2,'0'); html += `<img src="assets/thumbs/raizes-t0-${n}.jpg" data-full="assets/raizes-t0-${n}.jpg" alt="Raízes Estúdio T0 — imagem ${k+1}" loading="lazy" data-idx="${k}"/>`; });
+    gal.innerHTML = html;
+    if (!html) { document.getElementById('galeria').style.display='none'; document.querySelectorAll('a[href$=galeria]').forEach(a=>a.style.display='none'); }
+    const u = waUrl(t('waRaizesT0'));
+    ['hero-wa','form-wa','wa-float'].forEach(id => { const el=document.getElementById(id); if(el) el.href=u; });
+    const imgs = Array.from(document.querySelectorAll('.gallery-grid img')).map(i=>i.dataset.full||i.src);
+    let cur=0; const lb=document.getElementById('lightbox'), li=document.getElementById('lightbox-img');
+    function op(i){cur=i;li.src=imgs[i];lb.classList.add('open');document.body.style.overflow='hidden';}
+    function cl(){lb.classList.remove('open');document.body.style.overflow='';}
+    document.querySelectorAll('.gallery-grid img').forEach(im=>im.addEventListener('click',()=>op(+im.dataset.idx)));
+    document.getElementById('lightbox-close').addEventListener('click',cl);
+    document.getElementById('lightbox-prev').addEventListener('click',()=>op((cur-1+imgs.length)%imgs.length));
+    document.getElementById('lightbox-next').addEventListener('click',()=>op((cur+1)%imgs.length));
+    lb.addEventListener('click',e=>{if(e.target===lb)cl();});
+    document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')cl();if(e.key==='ArrowLeft')op((cur-1+imgs.length)%imgs.length);if(e.key==='ArrowRight')op((cur+1)%imgs.length);});
+    // Swipe no telemóvel: deslizar para mudar de imagem
+    let _tx=0,_ty=0;
+    lb.addEventListener('touchstart',e=>{_tx=e.changedTouches[0].clientX;_ty=e.changedTouches[0].clientY;},{passive:true});
+    lb.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-_tx,dy=e.changedTouches[0].clientY-_ty;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.5){dx<0?op((cur+1)%imgs.length):op((cur-1+imgs.length)%imgs.length);}else if(Math.abs(dy)>80&&Math.abs(dy)>Math.abs(dx)*1.5){cl();}},{passive:true});
+  });
+  </script>
+  <script data-goatcounter="https://swilan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

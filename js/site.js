@@ -124,6 +124,7 @@ function estadoBadge(estado) {
   if (estado === 'pronto')     return `<span class="state state-pronto">${t('estadoPronto')}</span>`;
   if (estado === 'construcao') return `<span class="state state-soon">${t('estadoConstrucao')}</span>`;
   if (estado === 'obra')       return `<span class="state state-soon">${t('estadoObra')}</span>`;
+  if (estado === 'projeto')    return `<span class="state state-soon">${t('estadoProjeto')}</span>`;
   return `<span class="state state-life">${t('estadoLifestyle')}</span>`;
 }
 
@@ -219,7 +220,7 @@ function initImovelForm(origemLabel) {
     data.consentimento = rgpd ? rgpd.checked : null;
 
     // tags automáticas
-    const tagMap = { 'gaia-c':['Gaia C','Entrega 2026'], 'gaia-d':['Gaia D','Entrega 2026'], 'axis-t0':['Áxis T0','Entrega 2027'], 'axis-t1':['Áxis T1','Entrega 2027'] };
+    const tagMap = { 'gaia-c':['Gaia C','Entrega 2026'], 'gaia-d':['Gaia D','Entrega 2026'], 'axis-t0':['Áxis T0','Entrega 2027'], 'axis-t1':['Áxis T1','Entrega 2027'], 'raizes-t0':['Raízes T0','Escritura 2030'], 'raizes-t1':['Raízes T1','Escritura 2030'] };
     let tags = (tagMap[data.imovel] || ['Geral']).slice();
     const objT = { 'Habitação própria':'Habitação própria', 'Segunda habitação':'Segunda habitação', 'Investimento patrimonial':'Investidor', 'Compra para revenda':'Investidor' };
     if (objT[data.objetivo]) tags.push(objT[data.objetivo]);
@@ -228,7 +229,7 @@ function initImovelForm(origemLabel) {
     data.tags = tags.join(', ');
 
     // Resumo formatado (HTML) — pronto a usar no corpo do email de notificação
-    const nomes = { 'gaia-c':'Gaia — Fração C', 'gaia-d':'Gaia — Fração D', 'axis-t0':'Áxis — Estúdio T0', 'axis-t1':'Áxis — Apartamento T1', 'portfolio':'Portfólio completo' };
+    const nomes = { 'gaia-c':'Gaia — Fração C', 'gaia-d':'Gaia — Fração D', 'axis-t0':'Áxis — Estúdio T0', 'axis-t1':'Áxis — Apartamento T1', 'raizes-t0':'Raízes — Estúdio T0', 'raizes-t1':'Raízes — Apartamento T1', 'portfolio':'Portfólio completo' };
     data.resumo =
       '<b>Nome:</b> ' + (data.nome || '—') + '<br>' +
       '<b>Email:</b> ' + (data.email || '—') + '<br>' +
@@ -346,7 +347,7 @@ function applyI18n() {
 
 function applyLangLinks() {
   if (!CONFIG.langAtivo) return;
-  const pages = ['index.html','imoveis.html','gaia.html','contacto.html','sobre.html','processo.html','portfolio.html','gaia-c.html','gaia-d.html','axis-t0.html','axis-t1.html','dossier.html','faq.html'];
+  const pages = ['index.html','imoveis.html','gaia.html','contacto.html','sobre.html','processo.html','portfolio.html','gaia-c.html','gaia-d.html','axis-t0.html','axis-t1.html','raizes-t0.html','raizes-t1.html','dossier.html','faq.html'];
   pages.forEach(page => document.querySelectorAll(`[href="${page}"]`).forEach(a => { a.href = pageUrl(page); }));
 }
 
