@@ -34,6 +34,7 @@ function renderNav(activePage) {
       <a href="${pageUrl('index.html')}"    ${A('index')}>${t('navInicio')}</a>
       <a href="${pageUrl('imoveis.html')}"  ${portfolioActive ? 'class="active"':''}>${t('navPortfolio')}</a>
       <a href="${pageUrl('gaia.html')}"     ${['gaia','gaia-c','gaia-d','axis-t0','axis-t1'].includes(activePage)?'class="active"':''}>${t('navGaia')}</a>
+      <a href="${pageUrl('gondomar.html')}" ${['gondomar','raizes-t0','raizes-t1'].includes(activePage)?'class="active"':''}>${t('navGondomar')}</a>
       <a href="${pageUrl('sobre.html')}"    ${A('sobre')}>${t('navSobre')}</a>
       <a href="${pageUrl('processo.html')}" ${A('processo')}>${t('navProcesso')}</a>
       <a href="${pageUrl('contacto.html')}" ${A('contacto')}>${t('navContacto')}</a>
@@ -347,7 +348,7 @@ function applyI18n() {
 
 function applyLangLinks() {
   if (!CONFIG.langAtivo) return;
-  const pages = ['index.html','imoveis.html','gaia.html','contacto.html','sobre.html','processo.html','portfolio.html','gaia-c.html','gaia-d.html','axis-t0.html','axis-t1.html','raizes-t0.html','raizes-t1.html','dossier.html','faq.html'];
+  const pages = ['index.html','imoveis.html','gaia.html','gondomar.html','contacto.html','sobre.html','processo.html','portfolio.html','gaia-c.html','gaia-d.html','axis-t0.html','axis-t1.html','raizes-t0.html','raizes-t1.html','dossier.html','faq.html'];
   pages.forEach(page => document.querySelectorAll(`[href="${page}"]`).forEach(a => { a.href = pageUrl(page); }));
 }
 
