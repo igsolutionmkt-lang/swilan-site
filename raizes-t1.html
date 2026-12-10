@@ -250,7 +250,7 @@
   <script>
   document.addEventListener('DOMContentLoaded', () => {
     const gal = document.getElementById('gal'); let html='';
-    [].forEach((i,k)=>{ const n=String(i).padStart(2,'0'); html += `<img src="assets/thumbs/raizes-t1-${n}.jpg" data-full="assets/raizes-t1-${n}.jpg" alt="Raízes Apartamento T1 — imagem ${k+1}" loading="lazy" data-idx="${k}"/>`; });
+    [1,2,3,4,5,6].forEach((i,k)=>{ const n=String(i).padStart(2,'0'); html += `<img src="assets/thumbs/raizes-t1-${n}.jpg" data-full="assets/raizes-t1-${n}.jpg" alt="Raízes Apartamento T1 — imagem ${k+1}" loading="lazy" data-idx="${k}"/>`; });
     gal.innerHTML = html;
     if (!html) { document.getElementById('galeria').style.display='none'; document.querySelectorAll('a[href$=galeria]').forEach(a=>a.style.display='none'); }
     const u = waUrl(t('waRaizesT1'));
