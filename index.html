@@ -43,45 +43,61 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/imovel.css"/>
+  <link rel="stylesheet" href="css/home.css"/>
 </head>
-<body data-page="index">
+<body data-page="index" class="v2">
 
   <nav id="nav"></nav>
 
-  <!-- ① HERO -->
-  <section class="page-hero">
-    <img src="assets/gaia-c.jpg" alt="Fração C em Gaia — terraço privativo com piscina e jardim" loading="eager" fetchpriority="high"/>
-    <div class="overlay"></div>
-    <div class="hero-content">
-      <p class="eyebrow" style="color:var(--gold);" data-i18n="ixHeroTag">SWILAN · Vila Nova de Gaia</p>
-      <h1 data-i18n="ixH1">Casas em Gaia,<br/>entre o mar e o Douro</h1>
-      <p class="sub" data-i18n="ixSub">Dois T2 com terraço e piscina em Canidelo, perto da praia, um T0 e um T1 num edifício de 1930 perto do Cais de Gaia e, em Fânzeres (Gondomar), três apartamentos em projeto. Enviamos plantas, áreas e documentos a quem pedir.</p>
-      <div class="btn-row center" style="margin-top:2rem;">
-        <a href="imoveis.html" class="btn btn-gold" data-i18n="ctaPortfolio">Ver portfólio</a>
-        <a href="dossier.html" class="btn btn-ghost" data-i18n="ctaDossier">Receber dossier completo</a>
-        <a href="contacto.html" class="btn btn-ghost" data-i18n="ctaVisita">Agendar visita privada</a>
+  <section id="ihero">
+    <img src="assets/gaia-c.jpg" alt="Terraço privativo com piscina, Sal D'Ouro Coast, Canidelo" loading="eager" fetchpriority="high"/>
+    <div class="ov"></div>
+    <div class="c">
+      <p class="hero-label" data-i18n="ixHeroTag">SWILAN · Vila Nova de Gaia e Gondomar</p>
+      <h1 data-i18n="ixH1">Casas à venda<br/>em Gaia e Gondomar</h1>
+      <p class="hero-sub" data-i18n="ixSub">Do estúdio de 32 m² ao T2 com piscina privativa. Sete casas em três empreendimentos, vendidas diretamente pela SWILAN.</p>
+      <div class="hero-acoes" style="margin-top:1.8rem;">
+        <a href="#casas" class="btn btn-gold" data-i18n="hmVer">Ver as 7 casas</a>
+        <a id="hero-wa" href="#" target="_blank" rel="noopener" class="btn btn-claro"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.526 5.845L.057 23.886l6.187-1.452A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.81 9.81 0 01-5.007-1.372l-.36-.213-3.672.862.877-3.581-.234-.369A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg> <span data-i18n="ctaWa">Falar no WhatsApp</span></a>
       </div>
-      <p class="micro" data-i18n="ixMicro">Canidelo · Rua de Vera Cruz · Vila Nova de Gaia</p>
     </div>
   </section>
 
-  <!-- ② O PORTFÓLIO -->
-  <section class="section">
-    <div class="section-inner">
-      <div class="section-title reveal" style="text-align:center;">
-        <span class="eyebrow" data-i18n="ixPortEyebrow">Os imóveis</span>
-        <h2 data-i18n="ixPortH2">Sete casas,<br/>três empreendimentos.</h2>
-        <span class="gold-line"></span>
-        <p style="max-width:620px;margin:1.4rem auto 0;opacity:.72;font-size:.95rem;line-height:1.7;" data-i18n="ixPortP">Em Canidelo, a 5 minutos a pé da praia de Lavadores, duas frações T2 com terraço e piscina. Perto do Cais de Gaia, um estúdio e um T1 num edifício de 1930 a ser reabilitado. Em Fânzeres, Gondomar, dois T0 e um T1 no Raízes, um condomínio fechado com piscina, com escritura prevista para 2030.</p>
+  <section class="casas" id="casas">
+    <h2 data-i18n="ixPortH2">Sete casas,<br/>três empreendimentos.</h2>
+    <div class="grupo">
+      <div class="grupo-txt">
+        <h3>Sal D'Ouro Coast</h3>
+        <p class="sitio">Canidelo, Vila Nova de Gaia</p>
+        <p data-i18n="hmG1P">A 5 minutos a pé da praia de Lavadores. Duas frações T2 com terraço e piscina privativos.</p>
+        <a href="gaia.html" data-i18n="hmVerEmp">Ver o empreendimento →</a>
       </div>
-      <div id="cards-home" class="portfolio-grid"></div>
+      <div id="g-saldouro" class="portfolio-grid" data-ids="gaia-c,gaia-d"></div>
+    </div>
+    <div class="grupo">
+      <div class="grupo-txt">
+        <h3>Áxis Residencial</h3>
+        <p class="sitio">Rua de Vera Cruz, Vila Nova de Gaia</p>
+        <p data-i18n="hmG2P">Edifício de 1930 reabilitado, perto do Cais de Gaia. Um estúdio e um T1, com entrega prevista em abril de 2027.</p>
+        <a href="gaia.html" data-i18n="hmVerEmp">Ver o empreendimento →</a>
+      </div>
+      <div id="g-axis" class="portfolio-grid" data-ids="axis-t0,axis-t1"></div>
+    </div>
+    <div class="grupo">
+      <div class="grupo-txt">
+        <h3>Raízes</h3>
+        <p class="sitio">Fânzeres, Gondomar</p>
+        <p data-i18n="hmG3P">Condomínio fechado com piscina, a cerca de 200 m do metro. Dois estúdios e um T1, com escritura prevista para 2030.</p>
+        <a href="gondomar.html" data-i18n="hmVerEmp">Ver o empreendimento →</a>
+      </div>
+      <div id="g-raizes" class="portfolio-grid" data-ids="raizes-t0,raizes-t1"></div>
     </div>
   </section>
 
-  <!-- ④ EDITORIAL GAIA -->
-  <section style="background:var(--sand);">
+  <section class="destaque" style="background:var(--sand);">
     <div class="editorial">
-      <div class="editorial-img" style="background-image:url('assets/gaia-c.jpg');background-color:var(--navy);"></div>
+      <div class="editorial-img" style="background-image:url('assets/gaia-d.jpg');background-color:var(--navy);"></div>
       <div class="editorial-text">
         <span class="eyebrow" data-i18n="ixEdGaiaEyebrow">Gaia · Sal D'Ouro Coast</span>
         <h2 data-i18n="ixEdGaiaH2">Terraço com piscina,<br/>a 5 minutos da praia</h2>
@@ -97,59 +113,30 @@
     </div>
   </section>
 
-  <!-- ⑦ DOCUMENTAÇÃO E CONFIANÇA -->
-  <section class="section">
-    <div class="section-inner">
-      <div class="section-title reveal" style="text-align:center;">
-        <span class="eyebrow" data-i18n="ixTrustEyebrow">Antes de decidir</span>
-        <h2 data-i18n="ixTrustH2">Tudo por escrito antes da visita</h2>
-        <span class="gold-line"></span>
-        <p style="max-width:680px;margin:1.4rem auto 0;opacity:.74;font-size:.95rem;line-height:1.7;" data-i18n="ixTrustP">Para cada imóvel preparamos um dossier com plantas, áreas, imagens e a documentação que existe. As dúvidas são respondidas por quem acompanha a venda, sem intermediários.</p>
-      </div>
-      <div class="trust-list reveal">
-        <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="ixTrust1">Licenças e documentação disponíveis.</span></div>
-        <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="ixTrust2">Plantas e áreas mediante pedido.</span></div>
-        <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="ixTrust3">Dossier completo por imóvel.</span></div>
-        <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="ixTrust4">Visitas ao local e à obra, por marcação.</span></div>
-        <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="ixTrust5">Acompanhamento até à escritura ou à entrega.</span></div>
-        <div class="trust-item"><svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> <span data-i18n="ixTrust6">Respostas diretas por WhatsApp ou email.</span></div>
-      </div>
-      <!-- Números de confiança -->
-      <div class="stats-row reveal" style="margin-top:4rem;max-width:900px;margin-left:auto;margin-right:auto;">
-        <div class="stat-item"><div class="n">7</div><div class="l" data-i18n="ixStat3">Imóveis à venda</div></div>
-        <div class="stat-item"><div class="n">203 m²</div><div class="l" data-i18n="ixStat4">Terraço (máx.)</div></div>
+  <section class="quem">
+    <div class="in">
+      <img src="assets/proprietaria.jpg" data-i18n-alt="sbPropAlt" alt="Swilan Cuénod, fundadora da SWILAN" width="972" height="1215" loading="lazy" decoding="async"/>
+      <div>
+        <h2 data-i18n="sbQuemH2">A SWILAN vende diretamente um pequeno número de imóveis em Vila Nova de Gaia e Gondomar.</h2>
+        <p data-i18n="sbQuemP">Trabalhamos com poucos imóveis de cada vez, para conhecer bem cada um e responder com detalhe a quem pergunta.</p>
+        <p data-i18n="ixTrustP">Para cada imóvel preparamos um dossier com plantas, áreas, imagens e a documentação que existe. As dúvidas são respondidas por quem acompanha a venda, sem intermediários.</p>
+        <div class="assin">
+          <b data-i18n="sbPropAssin">Swilan Cuénod</b><span data-i18n="sbPropCargo">Fundadora</span>
+          <a href="sobre.html" data-i18n="hmSobre">Conhecer a SWILAN →</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ⑧ PROCESSO -->
-  <section class="section section--dark">
-    <div class="section-inner">
-      <div class="section-title reveal" style="text-align:center;">
-        <span class="eyebrow" data-i18n="prEyebrow">Processo</span>
-        <h2 style="color:var(--cream);" data-i18n="ixProcH2">Como comprar</h2>
-        <span class="gold-line"></span>
+  <section class="fecho">
+    <div class="in">
+      <div>
+        <h2 data-i18n="ixCtaH2">Quer ver as plantas e os documentos?</h2>
+        <p data-i18n="ixCtaP">Diga-nos qual é o imóvel e enviamos o dossier com plantas, áreas, imagens e os passos para avançar.</p>
       </div>
-      <div class="steps">
-        <div class="step reveal"><div class="step-n">01</div><h4 style="color:var(--cream);" data-i18n="ixStep1T">Escolha o imóvel</h4><p data-i18n="ixStep1P">Veja os imóveis e escolha o que lhe interessa.</p></div>
-        <div class="step reveal" style="transition-delay:.1s"><div class="step-n">02</div><h4 style="color:var(--cream);" data-i18n="ixStep2T">Peça o dossier</h4><p data-i18n="ixStep2P">Enviamos plantas, áreas, imagens e documentos.</p></div>
-        <div class="step reveal" style="transition-delay:.2s"><div class="step-n">03</div><h4 style="color:var(--cream);" data-i18n="ixStep3T">Agende uma visita</h4><p data-i18n="ixStep3P">No local, por chamada ou numa reunião, como preferir.</p></div>
-        <div class="step reveal" style="transition-delay:.3s"><div class="step-n">04</div><h4 style="color:var(--cream);" data-i18n="ixStep4T">Decida</h4><p data-i18n="ixStep4P">Proposta ou compra, com acompanhamento até à escritura.</p></div>
-      </div>
-      <p style="text-align:center;color:rgba(247,243,236,.6);font-size:.85rem;margin-top:2.5rem;max-width:620px;margin-left:auto;margin-right:auto;" data-i18n="ixProcNote">Basta dizer-nos que imóvel lhe interessa. Enviamos a informação e combinamos consigo o passo seguinte.</p>
-    </div>
-  </section>
-
-  <!-- ⑨ CTA FINAL -->
-  <section class="section">
-    <div class="cta-final reveal">
-      <span class="eyebrow" data-i18n="shProximoPasso">Próximo passo</span>
-      <h2 data-i18n="ixCtaH2">Quer ver as plantas e os documentos?</h2>
-      <p data-i18n="ixCtaP">Diga-nos qual é o imóvel e enviamos o dossier com plantas, áreas, imagens e os passos para avançar.</p>
-      <div class="btn-row center">
+      <div class="acoes">
         <a href="dossier.html" class="btn btn-gold" data-i18n="cardDossier">Receber dossier</a>
-        <a href="contacto.html" class="btn" style="border:1px solid var(--gold);color:var(--gold);" data-i18n="ctaVisita">Agendar visita privada</a>
-        <a id="cta-wa" href="#" target="_blank" rel="noopener" class="btn" style="background:#25D366;color:#fff;" data-i18n="ctaWa">Falar no WhatsApp</a>
+        <a id="cta-wa" href="#" target="_blank" rel="noopener" class="btn btn-claro"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.526 5.845L.057 23.886l6.187-1.452A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.81 9.81 0 01-5.007-1.372l-.36-.213-3.672.862.877-3.581-.234-.369A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg><span data-i18n="ctaWa">Falar no WhatsApp</span></a>
       </div>
     </div>
   </section>
@@ -164,8 +151,13 @@
   <script src="js/animations.js" defer></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
-      const el = document.getElementById('cta-wa');
-      if (el) el.href = waUrl(t('waIndex'));
+      // cartoes de cada empreendimento (nomes curtos: o empreendimento ja esta no cabecalho do grupo)
+      document.querySelectorAll('[data-ids]').forEach(g => {
+        const ids = g.dataset.ids.split(',');
+        renderCards(g.id, 0, im => ids.includes(im.id), { curto: true });
+      });
+      const u = waUrl(t('waIndex'));
+      ['cta-wa', 'hero-wa'].forEach(id => { const el = document.getElementById(id); if (el) el.href = u; });
     });
   </script>
   <script data-goatcounter="https://swilan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

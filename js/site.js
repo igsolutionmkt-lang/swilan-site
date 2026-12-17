@@ -164,7 +164,8 @@ function estadoBadge(estado) {
   return `<span class="state state-life">${t('estadoLifestyle')}</span>`;
 }
 
-function renderCards(containerId, limit, filterFn) {
+// opts.curto: dentro de um grupo por empreendimento, mostra so "Fracao C" (sem "Gaia — ") e esconde a regiao
+function renderCards(containerId, limit, filterFn, opts = {}) {
   const container = document.getElementById(containerId);
   if (!container) return;
   let imoveis = CONFIG.imoveis.slice();
@@ -180,8 +181,8 @@ function renderCards(containerId, limit, filterFn) {
         ${estadoBadge(im.estado)}
       </a>
       <div class="pcard-body">
-        <p class="pcard-region">${im.regiao}</p>
-        <h3 class="pcard-name">${im.nome}</h3>
+        ${opts.curto ? '' : `<p class="pcard-region">${im.regiao}</p>`}
+        <h3 class="pcard-name">${opts.curto ? im.nome.split(' — ').pop() : im.nome}</h3>
         <p class="pcard-highlight">${im.destaque}</p>
         <div class="pcard-foot">
           <span class="pcard-price">${im.preco === 'Sob consulta' ? t('shSobConsulta') : im.preco}</span>
