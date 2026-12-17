@@ -22,6 +22,34 @@ function waUrl(msg) {
 }
 
 // ── Nav ───────────────────────────────────────────────────────────
+// ── Seletor de lingua (bandeiras em SVG: o Windows nao desenha emojis de bandeira) ──
+const LANGS = { pt: { nome: 'Português' }, en: { nome: 'English' }, es: { nome: 'Español' } };
+function langFlag(l, k) {
+  const svg = {
+    pt: `<rect width="30" height="20" fill="#DA291C"/><rect width="12" height="20" fill="#046A38"/>
+         <circle cx="12" cy="10" r="4.4" fill="none" stroke="#FFE900" stroke-width="1.5"/>
+         <path d="M10.3 7.4h3.4v3.8a1.7 1.7 0 0 1-3.4 0z" fill="#DA291C" stroke="#fff" stroke-width=".7"/>`,
+    es: `<rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/>`,
+    // o id do recorte leva sufixo: a bandeira inglesa aparece duas vezes (botao e lista)
+    en: `<clipPath id="uk-${k}"><path d="M15 10h15v10zv10H0zH0V0zV0h15z"/></clipPath>
+         <rect width="30" height="20" fill="#012169"/>
+         <path d="M0 0l30 20M30 0L0 20" stroke="#fff" stroke-width="4"/>
+         <path d="M0 0l30 20M30 0L0 20" clip-path="url(#uk-${k})" stroke="#C8102E" stroke-width="2.4"/>
+         <path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6"/>
+         <path d="M15 0v20M0 10h30" stroke="#C8102E" stroke-width="3.6"/>`,
+  }[l];
+  return `<svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true">${svg}</svg>`;
+}
+function initLangMenu() {
+  const m = document.querySelector('.lang-menu');
+  if (!m) return;
+  const btn = m.querySelector('.lang-btn'), list = m.querySelector('.lang-list');
+  const abrir = on => { btn.setAttribute('aria-expanded', on); list.hidden = !on; };
+  btn.addEventListener('click', e => { e.stopPropagation(); abrir(list.hidden); });
+  document.addEventListener('click', e => { if (!m.contains(e.target)) abrir(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !list.hidden) { abrir(false); btn.focus(); } });
+}
+
 function renderNav(activePage) {
   const portfolioActive = ['imoveis','portfolio'].includes(activePage);
   const A = p => activePage === p ? 'class="active"' : '';
@@ -40,8 +68,14 @@ function renderNav(activePage) {
       <a href="${pageUrl('contacto.html')}" ${A('contacto')}>${t('navContacto')}</a>
     </nav>
     <div id="nav-right">
-      <div class="lang-switch">
-        ${['pt','en','es'].map(l => `<a href="${langUrl(l)}" class="${getLang()===l?'active':''}">${l.toUpperCase()}</a>`).join('<span>·</span>')}
+      <div class="lang-menu">
+        <button type="button" class="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="${LANGS[getLang()].nome}">
+          ${langFlag(getLang(), 'b')}<span>${getLang().toUpperCase()}</span>
+          <svg class="chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+        </button>
+        <ul class="lang-list" hidden>
+          ${Object.keys(LANGS).map(l => `<li><a href="${langUrl(l)}" lang="${l}" hreflang="${l}" class="${getLang()===l?'active':''}">${langFlag(l, 'l')}${LANGS[l].nome}</a></li>`).join('')}
+        </ul>
       </div>
       <a href="${waUrl()}" class="btn-wa-nav" target="_blank" rel="noopener">${WA_SVG} ${t('navWa')}</a>
       <button id="nav-hamburger" onclick="document.getElementById('nav-links').classList.toggle('open')" aria-label="Menu">
@@ -49,6 +83,7 @@ function renderNav(activePage) {
       </button>
     </div>
   `;
+  initLangMenu();
 }
 
 // ── Footer ────────────────────────────────────────────────────────
