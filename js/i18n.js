@@ -374,8 +374,8 @@ const I18N = {
     prCtaP:"Diga-nos o imóvel e o que procura. Enviamos o dossier e combinamos o passo seguinte.",
 
     // ── Footer ────────────────────────────────
-    footerLinks:  ["Portfólio","Gaia","Dossier Privado","Contacto","Perguntas frequentes"],
-    footerLinks2: ["imoveis.html","gaia.html","dossier.html","contacto.html","faq.html"],
+    footerLinks:  ["Portfólio","Gaia","Gondomar","Dossier Privado","Contacto","Perguntas frequentes"],
+    footerLinks2: ["imoveis.html","gaia.html","gondomar.html","dossier.html","contacto.html","faq.html"],
 
     // Gondomar
     navGondomar: "Gondomar",
@@ -778,8 +778,8 @@ const I18N = {
     prNote:"Some specifications are presented subject to documentary confirmation. Full information on each property is provided in its dossier.",
     prCtaH2:"Start with the dossier for the property that interests you",
     prCtaP:"Tell us the property and what you are looking for. We send the dossier and agree the next step.",
-    footerLinks:["Portfolio","Gaia","Private Dossier","Contact","FAQ"],
-    footerLinks2:["imoveis.html","gaia.html","dossier.html","contacto.html","faq.html"],
+    footerLinks:["Portfolio","Gaia","Gondomar","Private Dossier","Contact","FAQ"],
+    footerLinks2:["imoveis.html","gaia.html","gondomar.html","dossier.html","contacto.html","faq.html"],
 
     // Gondomar
     navGondomar: "Gondomar",
@@ -1182,8 +1182,8 @@ const I18N = {
     prNote:"Algunas características se presentan sujetas a confirmación documental. La información completa de cada inmueble se facilita en su dossier.",
     prCtaH2:"Empiece por el dossier del inmueble que le interesa",
     prCtaP:"Díganos el inmueble y qué busca. Enviamos el dossier y acordamos el siguiente paso.",
-    footerLinks:["Portafolio","Gaia","Dossier Privado","Contacto","Preguntas frecuentes"],
-    footerLinks2:["imoveis.html","gaia.html","dossier.html","contacto.html","faq.html"],
+    footerLinks:["Portafolio","Gaia","Gondomar","Dossier Privado","Contacto","Preguntas frecuentes"],
+    footerLinks2:["imoveis.html","gaia.html","gondomar.html","dossier.html","contacto.html","faq.html"],
 
     // Gondomar
     navGondomar: "Gondomar",

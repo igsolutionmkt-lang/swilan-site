@@ -317,7 +317,19 @@ function renderFounderCard() {
       </div>
       <a href="${waUrl()}" class="founder-card-wa" target="_blank" rel="noopener">${WA_SVG}<span data-i18n="navWa">Falar no WhatsApp</span></a>`;
     form.parentNode.insertBefore(card, form);
+    if (temFundoEscuro(card)) card.classList.add('founder-card--dark');
   });
+}
+
+// Fundo escuro de verdade (classe ou estilo no HTML): procura o primeiro antepassado com cor de fundo
+function temFundoEscuro(el) {
+  for (let n = el.parentElement; n; n = n.parentElement) {
+    const m = getComputedStyle(n).backgroundColor.match(/\d+(\.\d+)?/g);
+    if (!m || (m.length === 4 && +m[3] === 0)) continue;   // transparente: subir
+    const [r, g, b] = m.map(Number);
+    return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255 < 0.4;
+  }
+  return false;
 }
 
 function applyI18n() {

@@ -25,7 +25,7 @@ body::before {
 }
 
 /* Typography */
-h1, h2, h3, h4 { font-family: 'Cormorant Garamond', serif; font-weight: 300; line-height: 1.15; }
+h1, h2, h3, h4 { font-family: 'Cormorant Garamond', serif; font-weight: 300; line-height: 1.15; font-variant-numeric: lining-nums; }
 a { color: inherit; text-decoration: none; }
 img { display: block; max-width: 100%; }
 
@@ -193,7 +193,7 @@ img { display: block; max-width: 100%; }
   .founder-card { flex-wrap: wrap; }
   .founder-card-wa { margin-left: 0; width: 100%; justify-content: center; }
 }
-.section--dark .founder-card-nome { color: var(--cream); }
+.section--dark .founder-card-nome, .founder-card--dark .founder-card-nome { color: var(--cream); }
 
 .about-split--retrato { grid-template-columns: 440px 1fr; gap: 4rem; }
 .about-split--retrato img { height: auto; aspect-ratio: 4 / 5; }
