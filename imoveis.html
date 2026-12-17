@@ -41,38 +41,57 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="css/style.css"/>
-  <style>
-    .port-head { padding: 9rem 2rem 3rem; text-align:center; background:var(--navy); }
-    .port-head .eyebrow { color:var(--gold); }
-    .port-head h1 { font-family:'Cormorant Garamond',serif; color:var(--cream); font-size:clamp(2.2rem,5vw,3.8rem); font-weight:300; }
-    .port-head p { color:rgba(247,243,236,.6); font-size:.95rem; margin-top:1rem; max-width:560px; margin-left:auto; margin-right:auto; }
-  </style>
+  <link rel="stylesheet" href="css/imovel.css"/>
+  <link rel="stylesheet" href="css/portfolio.css"/>
 </head>
-<body data-page="imoveis">
+<body data-page="imoveis" class="v2">
   <nav id="nav"></nav>
 
-  <div class="port-head">
-    <span class="eyebrow" data-i18n="imEyebrow">Portfólio</span>
+  <header class="port-topo">
     <h1 data-i18n="imH1">Os imóveis à venda</h1>
-    <p data-i18n="imSub">Duas frações T2 em Gaia, com entrega prevista para final de 2026.</p>
+    <p data-i18n="imSubV2">Sete casas em Gaia e Gondomar, do estúdio de 32 m² ao T2 com piscina privativa. Venda direta, sem intermediários nem comissão de agência.</p>
+  </header>
+
+  <div class="filtro" role="group" aria-label="Filtrar por zona">
+    <button type="button" data-zona="" aria-pressed="true" data-i18n="flTodas">Todas</button>
+    <button type="button" data-zona="Gaia" aria-pressed="false">Gaia</button>
+    <button type="button" data-zona="Gondomar" aria-pressed="false">Gondomar</button>
   </div>
 
-  <section class="section" style="padding-top:2.5rem;">
-    <div class="section-inner">
-      <div id="cards-imoveis" class="portfolio-grid"></div>
+  <section class="port-grelha">
+    <div id="cards-imoveis" class="portfolio-grid"></div>
+  </section>
+
+  <section class="comparar" id="comparar">
+    <div class="in">
+      <h2 data-i18n="tbH2">Comparar as sete casas</h2>
+      <div class="tabela-wrap">
+        <table class="tab-comp">
+          <thead><tr><th data-i18n="tbCasa">Casa</th><th data-i18n="tbEmp">Empreendimento</th><th data-i18n="mTipologia">Tipologia</th><th data-i18n="mArea">Área</th><th data-i18n="tbExterior">Exterior</th><th data-i18n="tbEntrega">Entrega ou escritura</th><th data-i18n="tbPreco">Preço</th></tr></thead>
+          <tbody>
+          <tr><td><a href="gaia-c.html"><span data-i18n="nmGaiaC">Fração C</span></a></td><td>Sal D'Ouro Coast<span class="sub">Canidelo, Gaia</span></td><td>T2</td><td>102 m²</td><td><span data-i18n="tbTerr">Terraço com piscina</span> 136 m²</td><td><span data-i18n="v2Final">Final de 2026</span></td><td class="preco">695.000 €</td></tr>
+          <tr><td><a href="gaia-d.html"><span data-i18n="nmGaiaD">Fração D</span></a></td><td>Sal D'Ouro Coast<span class="sub">Canidelo, Gaia</span></td><td>T2</td><td>107 m²</td><td><span data-i18n="tbTerr">Terraço com piscina</span> 203 m²</td><td><span data-i18n="v2Final">Final de 2026</span></td><td class="preco">725.000 €</td></tr>
+          <tr><td><a href="axis-t0.html"><span data-i18n="nmAxisT0">Estúdio T0</span></a></td><td>Áxis Residencial<span class="sub">Rua de Vera Cruz, Gaia</span></td><td>T0</td><td>32,90 m²</td><td>—</td><td><span data-i18n="v2Abr27">Abril de 2027</span></td><td class="preco"><span data-i18n="shSobConsulta">Sob consulta</span></td></tr>
+          <tr><td><a href="axis-t1.html"><span data-i18n="nmAxisT1">Apartamento T1</span></a></td><td>Áxis Residencial<span class="sub">Rua de Vera Cruz, Gaia</span></td><td>T1</td><td>32,30 m²</td><td>—</td><td><span data-i18n="v2Abr27">Abril de 2027</span></td><td class="preco"><span data-i18n="shSobConsulta">Sob consulta</span></td></tr>
+          <tr><td><a href="raizes-t0.html"><span data-i18n="nmRaizesT0">Estúdio T0</span></a><span class="sub"><span data-i18n="v2Piso">Piso</span> 2</span></td><td>Raízes<span class="sub">Fânzeres, Gondomar</span></td><td>T0</td><td>38 m²</td><td><span data-i18n="mVaranda">Varanda</span> 4,80 m²</td><td><span data-i18n="v2Esc2030">2.º semestre de 2030</span></td><td class="preco"><span data-i18n="shSobConsulta">Sob consulta</span></td></tr>
+          <tr><td><a href="raizes-t0.html"><span data-i18n="nmRaizesT0">Estúdio T0</span></a><span class="sub"><span data-i18n="v2Piso">Piso</span> 3</span></td><td>Raízes<span class="sub">Fânzeres, Gondomar</span></td><td>T0</td><td>38 m²</td><td><span data-i18n="mVaranda">Varanda</span> 4,80 m²</td><td><span data-i18n="v2Esc2030">2.º semestre de 2030</span></td><td class="preco"><span data-i18n="shSobConsulta">Sob consulta</span></td></tr>
+          <tr><td><a href="raizes-t1.html"><span data-i18n="nmRaizesT1">Apartamento T1</span></a><span class="sub"><span data-i18n="v2Piso">Piso</span> 1</span></td><td>Raízes<span class="sub">Fânzeres, Gondomar</span></td><td>T1</td><td>52 m²</td><td><span data-i18n="mVaranda">Varanda</span> 4,50 m²</td><td><span data-i18n="v2Esc2030">2.º semestre de 2030</span></td><td class="preco"><span data-i18n="shSobConsulta">Sob consulta</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tab-nota" data-i18n="tbNota">Venda direta, sem intermediários. Nas frações de Gaia, a área indicada é a área bruta privativa. Áreas sujeitas a confirmação documental.</p>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section class="section section--dark">
-    <div class="cta-final reveal">
-      <span class="eyebrow" data-i18n="imCtaEyebrow">Dossier</span>
-      <h2 style="color:var(--cream);" data-i18n="imCtaH2">Receba o dossier do imóvel que lhe interessa</h2>
-      <p style="color:rgba(247,243,236,.7);" data-i18n="imCtaP">Plantas, áreas e documentação de cada imóvel, enviadas por pedido.</p>
-      <div class="btn-row center">
+  <section class="fecho">
+    <div class="in">
+      <div>
+        <h2 data-i18n="imCtaH2">Receba o dossier do imóvel que lhe interessa</h2>
+        <p data-i18n="imCtaP">Plantas, áreas e documentação de cada imóvel, enviadas por pedido.</p>
+      </div>
+      <div class="acoes">
         <a href="dossier.html" class="btn btn-gold" data-i18n="cardDossier">Receber dossier</a>
-        <a href="contacto.html" class="btn btn-ghost" data-i18n="ctaVisita">Agendar visita privada</a>
-        <a href="assets/swilan-brochura-pt.pdf" class="btn btn-ghost" data-brochura target="_blank" rel="noopener" data-i18n="btnBrochura">Descarregar brochura (PDF)</a>
+        <a id="cta-wa" href="#" target="_blank" rel="noopener" class="btn btn-claro"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.526 5.845L.057 23.886l6.187-1.452A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.81 9.81 0 01-5.007-1.372l-.36-.213-3.672.862.877-3.581-.234-.369A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg><span data-i18n="ctaWa">Falar no WhatsApp</span></a>
       </div>
     </div>
   </section>
@@ -84,6 +103,18 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
   <script src="js/animations.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // filtro por zona: volta a desenhar os cartoes so dessa zona
+      const bts = document.querySelectorAll('.filtro button');
+      bts.forEach(b => b.addEventListener('click', () => {
+        bts.forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+        const z = b.dataset.zona;
+        renderCards('cards-imoveis', 0, z ? im => im.regiao === z : null);
+      }));
+      const el = document.getElementById('cta-wa'); if (el) el.href = waUrl(t('waIndex'));
+    });
+  </script>
   <script data-goatcounter="https://swilan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

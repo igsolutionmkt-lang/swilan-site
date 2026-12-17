@@ -164,7 +164,10 @@ function estadoBadge(estado) {
   return `<span class="state state-life">${t('estadoLifestyle')}</span>`;
 }
 
-// opts.curto: dentro de um grupo por empreendimento, mostra so "Fracao C" (sem "Gaia — ") e esconde a regiao
+// Nome curto e texto de cada cartao vem do i18n (nmGaiaC, hlGaiaC...); se faltar, usa o config.
+const chaveImovel = (pre, id) => pre + id.replace(/(^|-)(\w)/g, (m, a, b) => b.toUpperCase());
+const trImovel = (pre, id, alt) => { const k = chaveImovel(pre, id); const v = t(k); return v === k ? alt : v; };
+// opts.curto: dentro de um grupo por empreendimento esconde a linha "empreendimento · regiao"
 function renderCards(containerId, limit, filterFn, opts = {}) {
   const container = document.getElementById(containerId);
   if (!container) return;
@@ -181,9 +184,9 @@ function renderCards(containerId, limit, filterFn, opts = {}) {
         ${estadoBadge(im.estado)}
       </a>
       <div class="pcard-body">
-        ${opts.curto ? '' : `<p class="pcard-region">${im.regiao}</p>`}
-        <h3 class="pcard-name">${opts.curto ? im.nome.split(' — ').pop() : im.nome}</h3>
-        <p class="pcard-highlight">${im.destaque}</p>
+        ${opts.curto ? '' : `<p class="pcard-region">${im.emp ? im.emp + ' · ' : ''}${im.regiao}</p>`}
+        <h3 class="pcard-name">${trImovel('nm', im.id, im.nome.split(' — ').pop())}</h3>
+        <p class="pcard-highlight">${trImovel('hl', im.id, im.destaque)}</p>
         <div class="pcard-foot">
           <span class="pcard-price">${im.preco === 'Sob consulta' ? t('shSobConsulta') : im.preco}</span>
           <a href="${pageUrl(im.url)}" class="pcard-cta">${t('cardVer')} →</a>

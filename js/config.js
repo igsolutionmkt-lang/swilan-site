@@ -45,6 +45,7 @@ const CONFIG = {
   imoveis: [
     {
       id:        "gaia-c",
+      emp:       "Sal D'Ouro Coast",
       estado:    "construcao",
       regiao:    "Gaia",
       foto:      "assets/gaia-c.jpg",
@@ -67,6 +68,7 @@ const CONFIG = {
     },
     {
       id:        "gaia-d",
+      emp:       "Sal D'Ouro Coast",
       estado:    "construcao",
       regiao:    "Gaia",
       foto:      "assets/gaia-d.jpg",
@@ -89,6 +91,7 @@ const CONFIG = {
     },
     {
       id:        "axis-t0",
+      emp:       "Áxis Residencial",
       estado:    "obra",
       regiao:    "Gaia",
       foto:      "assets/axis-t0.jpg",
@@ -105,6 +108,7 @@ const CONFIG = {
     },
     {
       id:        "axis-t1",
+      emp:       "Áxis Residencial",
       estado:    "obra",
       regiao:    "Gaia",
       foto:      "assets/axis-t1.jpg",
@@ -122,6 +126,7 @@ const CONFIG = {
     },
     {
       id:        "raizes-t0",
+      emp:       "Raízes",
       estado:    "projeto",
       regiao:    "Gondomar",
       foto:      "assets/raizes-t0.jpg",
@@ -138,6 +143,7 @@ const CONFIG = {
     },
     {
       id:        "raizes-t1",
+      emp:       "Raízes",
       estado:    "projeto",
       regiao:    "Gondomar",
       foto:      "assets/raizes-t1.jpg",
