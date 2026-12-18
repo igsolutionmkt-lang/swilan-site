@@ -41,51 +41,40 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="css/style.css"/>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quanto custam os imóveis?", "acceptedAnswer": {"@type": "Answer", "text": "As Frações C e D estão à venda por 695.000 € e 725.000 €. O preço do estúdio T0 e do T1 do Áxis Residencial é dado por pedido: diga-nos qual lhe interessa e enviamos o valor e as condições. O mesmo vale para os T0 e o T1 do Raízes, em Gondomar."}}, {"@type": "Question", "name": "Quando são entregues?", "acceptedAnswer": {"@type": "Answer", "text": "No Áxis Residencial, a entrega prevista é em abril de 2027. Nas Frações C e D, a data depende do andamento da obra; enviamos a previsão atualizada com o dossier. No Raízes, em Gondomar, a escritura está prevista para 2030."}}, {"@type": "Question", "name": "Que impostos paga quem compra casa em Portugal?", "acceptedAnswer": {"@type": "Answer", "text": "Na compra paga-se o IMT, que depende do valor e de a casa ser ou não habitação própria e permanente, e o Imposto do Selo de 0,8% sobre o valor da compra. Há ainda os custos da escritura e do registo. O simulador do Portal das Finanças dá o valor exato do IMT."}}, {"@type": "Question", "name": "Tenho até 35 anos. Tenho alguma isenção?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, se for a sua primeira habitação própria e permanente e não tiver tido casa nos últimos três anos. Desde agosto de 2024 há isenção de IMT e de Imposto do Selo até um valor que a lei atualiza todos os anos, e isenção parcial acima desse valor. Confirme o seu caso nas Finanças antes da escritura."}}, {"@type": "Question", "name": "Posso comprar com crédito à habitação?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. O banco avalia o imóvel e o seu rendimento, e o crédito tem de estar aprovado antes da escritura. Se precisar, podemos enviar plantas e áreas para o banco avançar com a avaliação."}}, {"@type": "Question", "name": "Como funciona a compra de um imóvel ainda em obra?", "acceptedAnswer": {"@type": "Answer", "text": "Normalmente assina-se um contrato-promessa com o pagamento de um sinal, e o resto paga-se na escritura, quando o imóvel é entregue. As condições de cada imóvel vêm no dossier."}}, {"@type": "Question", "name": "Sou estrangeiro. Posso comprar?", "acceptedAnswer": {"@type": "Answer", "text": "Pode. Não há restrições à compra de casa por estrangeiros em Portugal. Precisa de um número de contribuinte português (NIF) e, em regra, de uma conta num banco português. Falamos consigo em português, inglês ou espanhol."}}, {"@type": "Question", "name": "Posso visitar?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, por marcação. Nos imóveis em obra a visita é ao local, com o projeto e as plantas. Também podemos fazer uma chamada de vídeo se estiver longe."}}, {"@type": "Question", "name": "O T0 ou o T1 servem para arrendar?", "acceptedAnswer": {"@type": "Answer", "text": "Muitos compradores de T0 e T1 pensam em arrendar. Não prometemos rendimentos. Se for esse o seu plano, confirme na câmara municipal (Vila Nova de Gaia ou Gondomar) as regras para alojamento local antes de decidir."}}]}</script>
-  <style>
-    .proc-head { padding: 9rem 2rem 4rem; text-align:center; background:var(--navy); }
-    .faq-list{max-width:760px;margin:0 auto}.faq-list details{border-bottom:1px solid rgba(14,28,43,.12);padding:1.2rem 0}.faq-list summary{cursor:pointer;font-variant-numeric:lining-nums;font-family:'Cormorant Garamond',serif;font-size:1.35rem;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:1rem}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary::after{content:'+';color:var(--gold);font-size:1.4rem;line-height:1}.faq-list details[open] summary::after{content:'−'}.faq-list p{margin:.8rem 0 0;line-height:1.75;opacity:.8}
-    .proc-head .sub{color:rgba(247,243,236,.7);max-width:620px;margin:1rem auto 0;line-height:1.7}
-    .proc-head .eyebrow { color:var(--gold); }
-    .proc-head h1 { font-family:'Cormorant Garamond',serif; color:var(--cream); font-size:clamp(2.2rem,5vw,3.8rem); font-weight:300; }
-  </style>
+  <link rel="stylesheet" href="css/imovel.css"/>
+  <link rel="stylesheet" href="css/faq.css"/>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quanto custam os imóveis?","acceptedAnswer":{"@type":"Answer","text":"As Frações C e D estão à venda por 695.000 € e 725.000 €. O preço do estúdio T0 e do T1 do Áxis Residencial é dado por pedido: diga-nos qual lhe interessa e enviamos o valor e as condições. O mesmo vale para os T0 e o T1 do Raízes, em Gondomar."}},{"@type":"Question","name":"Quando são entregues?","acceptedAnswer":{"@type":"Answer","text":"No Áxis Residencial, a entrega prevista é em abril de 2027. Nas Frações C e D, a data depende do andamento da obra; enviamos a previsão atualizada com o dossier. No Raízes, em Gondomar, a escritura está prevista para 2030."}},{"@type":"Question","name":"O que é a lista de interessados?","acceptedAnswer":{"@type":"Answer","text":"No Áxis e no Raízes, a entrega e a escritura ainda estão longe. Se deixar o contacto, entra na lista e recebe primeiro as novidades e as notícias da obra. Não fica comprometido a nada."}},{"@type":"Question","name":"Quem vende os imóveis?","acceptedAnswer":{"@type":"Answer","text":"A SWILAN, diretamente, sem intermediários nem comissão de agência. Fala sempre com quem acompanha a venda, do primeiro contacto à escritura."}},{"@type":"Question","name":"Que impostos paga quem compra casa em Portugal?","acceptedAnswer":{"@type":"Answer","text":"Na compra paga-se o IMT, que depende do valor e de a casa ser ou não habitação própria e permanente, e o Imposto do Selo de 0,8% sobre o valor da compra. Há ainda os custos da escritura e do registo. O simulador do Portal das Finanças dá o valor exato do IMT."}},{"@type":"Question","name":"Tenho até 35 anos. Tenho alguma isenção?","acceptedAnswer":{"@type":"Answer","text":"Sim, se for a sua primeira habitação própria e permanente e não tiver tido casa nos últimos três anos. Desde agosto de 2024 há isenção de IMT e de Imposto do Selo até um valor que a lei atualiza todos os anos, e isenção parcial acima desse valor. Confirme o seu caso nas Finanças antes da escritura."}},{"@type":"Question","name":"Posso comprar com crédito à habitação?","acceptedAnswer":{"@type":"Answer","text":"Sim. O banco avalia o imóvel e o seu rendimento, e o crédito tem de estar aprovado antes da escritura. Se precisar, podemos enviar plantas e áreas para o banco avançar com a avaliação."}},{"@type":"Question","name":"Como funciona a compra de um imóvel ainda em obra?","acceptedAnswer":{"@type":"Answer","text":"Os termos da compra, como o contrato, o sinal e os pagamentos, são tratados diretamente com a SWILAN, caso a caso, e acompanhados até à escritura. Os dados de cada imóvel vêm no dossier."}},{"@type":"Question","name":"Sou estrangeiro. Posso comprar?","acceptedAnswer":{"@type":"Answer","text":"Pode. Não há restrições à compra de casa por estrangeiros em Portugal. Precisa de um número de contribuinte português (NIF) e, em regra, de uma conta num banco português. Falamos consigo em português, inglês ou espanhol."}},{"@type":"Question","name":"Posso visitar?","acceptedAnswer":{"@type":"Answer","text":"Sim, por marcação. Nos imóveis em obra a visita é ao local, com o projeto e as plantas. Também podemos fazer uma chamada de vídeo se estiver longe."}},{"@type":"Question","name":"O T0 ou o T1 servem para arrendar?","acceptedAnswer":{"@type":"Answer","text":"Muitos compradores de T0 e T1 pensam em arrendar. Não prometemos rendimentos. Se for esse o seu plano, confirme na câmara municipal (Vila Nova de Gaia ou Gondomar) as regras para alojamento local antes de decidir."}}]}</script>
 </head>
-<body data-page="faq">
+<body data-page="faq" class="v2">
   <nav id="nav"></nav>
 
-  <div class="proc-head">
-    <span class="eyebrow" data-i18n="fqEyebrow">Perguntas frequentes</span>
+  <header class="fq-topo">
     <h1 data-i18n="fqH1">O que nos perguntam antes de comprar</h1>
-    <p class="sub" data-i18n="fqSub">Preços, impostos, crédito, compra em obra e visitas. Se a sua dúvida não estiver aqui, pergunte-nos.</p>
-  </div>
+    <p data-i18n="fqSub">Preços, impostos, crédito, compra em obra e visitas. Se a sua dúvida não estiver aqui, pergunte-nos.</p>
+  </header>
 
-  <section class="section">
-    <div class="section-inner">
-      <div class="faq-list">
+  <div class="fq-corpo">
+    <aside class="fq-lado">
+      <h2 data-i18n="fqCtaH2">Ficou alguma dúvida?</h2>
+      <p data-i18n="fqCtaP">Escreva-nos por WhatsApp ou email. Respondemos normalmente em poucas horas.</p>
+      <a id="fq-wa" href="#" target="_blank" rel="noopener" class="btn btn-gold"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.526 5.845L.057 23.886l6.187-1.452A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.81 9.81 0 01-5.007-1.372l-.36-.213-3.672.862.877-3.581-.234-.369A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg><span data-i18n="ctaWa">Falar no WhatsApp</span></a>
+      <a class="mail" href="mailto:geral@swilan.com">geral@swilan.com</a>
+      <a class="outra" href="processo.html" data-i18n="v3VerProc">Ver o processo de compra →</a>
+    </aside>
+    <div class="faq-list">
         <details open><summary data-i18n="fqQ1">Quanto custam os imóveis?</summary><p data-i18n="fqA1">As Frações C e D estão à venda por 695.000 € e 725.000 €. O preço do estúdio T0 e do T1 do Áxis Residencial é dado por pedido: diga-nos qual lhe interessa e enviamos o valor e as condições. O mesmo vale para os T0 e o T1 do Raízes, em Gondomar.</p></details>
         <details><summary data-i18n="fqQ2">Quando são entregues?</summary><p data-i18n="fqA2">No Áxis Residencial, a entrega prevista é em abril de 2027. Nas Frações C e D, a data depende do andamento da obra; enviamos a previsão atualizada com o dossier. No Raízes, em Gondomar, a escritura está prevista para 2030.</p></details>
+        <details><summary data-i18n="fqQ10">O que é a lista de interessados?</summary><p data-i18n="fqA10">No Áxis e no Raízes, a entrega e a escritura ainda estão longe. Se deixar o contacto, entra na lista e recebe primeiro as novidades e as notícias da obra. Não fica comprometido a nada.</p></details>
+        <details><summary data-i18n="fqQ11">Quem vende os imóveis?</summary><p data-i18n="fqA11">A SWILAN, diretamente, sem intermediários nem comissão de agência. Fala sempre com quem acompanha a venda, do primeiro contacto à escritura.</p></details>
         <details><summary data-i18n="fqQ3">Que impostos paga quem compra casa em Portugal?</summary><p data-i18n="fqA3">Na compra paga-se o IMT, que depende do valor e de a casa ser ou não habitação própria e permanente, e o Imposto do Selo de 0,8% sobre o valor da compra. Há ainda os custos da escritura e do registo. O simulador do Portal das Finanças dá o valor exato do IMT.</p></details>
         <details><summary data-i18n="fqQ4">Tenho até 35 anos. Tenho alguma isenção?</summary><p data-i18n="fqA4">Sim, se for a sua primeira habitação própria e permanente e não tiver tido casa nos últimos três anos. Desde agosto de 2024 há isenção de IMT e de Imposto do Selo até um valor que a lei atualiza todos os anos, e isenção parcial acima desse valor. Confirme o seu caso nas Finanças antes da escritura.</p></details>
         <details><summary data-i18n="fqQ5">Posso comprar com crédito à habitação?</summary><p data-i18n="fqA5">Sim. O banco avalia o imóvel e o seu rendimento, e o crédito tem de estar aprovado antes da escritura. Se precisar, podemos enviar plantas e áreas para o banco avançar com a avaliação.</p></details>
-        <details><summary data-i18n="fqQ6">Como funciona a compra de um imóvel ainda em obra?</summary><p data-i18n="fqA6">Normalmente assina-se um contrato-promessa com o pagamento de um sinal, e o resto paga-se na escritura, quando o imóvel é entregue. As condições de cada imóvel vêm no dossier.</p></details>
+        <details><summary data-i18n="fqQ6">Como funciona a compra de um imóvel ainda em obra?</summary><p data-i18n="fqA6">Os termos da compra, como o contrato, o sinal e os pagamentos, são tratados diretamente com a SWILAN, caso a caso, e acompanhados até à escritura. Os dados de cada imóvel vêm no dossier.</p></details>
         <details><summary data-i18n="fqQ7">Sou estrangeiro. Posso comprar?</summary><p data-i18n="fqA7">Pode. Não há restrições à compra de casa por estrangeiros em Portugal. Precisa de um número de contribuinte português (NIF) e, em regra, de uma conta num banco português. Falamos consigo em português, inglês ou espanhol.</p></details>
         <details><summary data-i18n="fqQ8">Posso visitar?</summary><p data-i18n="fqA8">Sim, por marcação. Nos imóveis em obra a visita é ao local, com o projeto e as plantas. Também podemos fazer uma chamada de vídeo se estiver longe.</p></details>
         <details><summary data-i18n="fqQ9">O T0 ou o T1 servem para arrendar?</summary><p data-i18n="fqA9">Muitos compradores de T0 e T1 pensam em arrendar. Não prometemos rendimentos. Se for esse o seu plano, confirme na câmara municipal (Vila Nova de Gaia ou Gondomar) as regras para alojamento local antes de decidir.</p></details>
-      </div>
     </div>
-  </section>
-
-  <section class="section">
-    <div class="cta-final reveal">
-      <h2 data-i18n="fqCtaH2">Ficou alguma dúvida?</h2>
-      <p data-i18n="fqCtaP">Escreva-nos por WhatsApp ou email. Respondemos normalmente em poucas horas.</p>
-      <div class="btn-row center">
-        <a href="dossier.html" class="btn btn-gold" data-i18n="cardDossier">Receber dossier</a>
-        <a href="contacto.html" class="btn" style="border:1px solid var(--gold);color:var(--gold);" data-i18n="navContacto">Contacto</a>
-        <a href="assets/swilan-brochura-pt.pdf" class="btn" style="border:1px solid var(--gold);color:var(--gold);" data-brochura target="_blank" rel="noopener" data-i18n="btnBrochura">Descarregar brochura (PDF)</a>
-      </div>
-    </div>
-  </section>
+  </div>
 
   <footer id="footer"></footer>
   <script src="js/config.js"></script>
@@ -94,6 +83,11 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
   <script src="js/animations.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const el = document.getElementById('fq-wa'); if (el) el.href = waUrl(t('waIndex'));
+    });
+  </script>
   <script data-goatcounter="https://swilan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

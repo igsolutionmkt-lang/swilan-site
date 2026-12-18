@@ -1,0 +1,21 @@
+/* Perguntas frequentes (dez/2026). Usa tambem css/imovel.css (body.v2, botoes, aviso de cookies). */
+.fq-topo{max-width:1360px;margin:0 auto;padding:8.5rem 2rem 2rem;}
+.fq-topo h1{font-size:clamp(2.4rem,4.6vw,3.8rem);line-height:1.08;max-width:22ch;}
+.fq-topo p{font-size:1.15rem;line-height:1.6;color:rgba(14,28,43,.75);margin-top:1rem;max-width:60ch;}
+
+.fq-corpo{max-width:1360px;margin:0 auto;padding:1.5rem 2rem 5rem;display:grid;grid-template-columns:320px minmax(0,1fr);gap:5rem;align-items:start;}
+.fq-lado{position:sticky;top:96px;background:var(--navy);color:var(--cream);padding:2rem;}
+.fq-lado h2{color:var(--cream);font-size:1.9rem;line-height:1.15;}
+.fq-lado p{color:rgba(247,243,236,.72);font-size:.98rem;line-height:1.7;margin-top:.8rem;}
+.fq-lado .btn{display:flex;align-items:center;justify-content:center;gap:.5rem;width:100%;margin-top:1.4rem;}
+.fq-lado .mail{display:block;margin-top:1rem;color:var(--cream);font-size:.95rem;border-bottom:1px solid rgba(190,159,98,.6);width:max-content;}
+.fq-lado .outra{display:block;margin-top:1.2rem;color:rgba(247,243,236,.65);font-size:.85rem;}
+
+.faq-list details{border-bottom:1px solid rgba(14,28,43,.12);}
+.faq-list details:first-child{border-top:1px solid rgba(14,28,43,.12);}
+.faq-list summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1.5rem;padding:1.4rem 0;font-family:'Cormorant Garamond',serif;font-size:1.6rem;line-height:1.25;color:var(--navy);font-variant-numeric:lining-nums;}
+.faq-list summary::-webkit-details-marker{display:none;}
+.faq-list summary::after{content:'+';font-family:'Jost',sans-serif;font-size:1.5rem;font-weight:300;color:var(--gold);flex-shrink:0;transition:transform .2s;}
+.faq-list details[open] summary::after{transform:rotate(45deg);}
+.faq-list details p{font-size:1.05rem;line-height:1.8;color:rgba(14,28,43,.78);padding:0 3rem 1.6rem 0;max-width:70ch;}
+@media(max-width:900px){.fq-corpo{grid-template-columns:1fr;gap:2.5rem;padding:1rem 1.25rem 4rem;}.fq-lado{position:static;order:2;}.fq-topo{padding:7rem 1.25rem 1.5rem;}.faq-list summary{font-size:1.35rem;}.faq-list details p{padding-right:0;}}
