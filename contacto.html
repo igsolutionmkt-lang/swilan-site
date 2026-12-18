@@ -41,121 +41,62 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="css/style.css"/>
-  <style>
-    .contact-wrap { padding: 9rem 2rem 5rem; }
-    #form-msg { display:none; margin-top:1rem; font-size:.88rem; line-height:1.5; }
-  </style>
+  <link rel="stylesheet" href="css/imovel.css"/>
+  <link rel="stylesheet" href="css/contacto.css"/>
 </head>
-<body data-page="contacto">
+<body data-page="contacto" class="v2">
   <nav id="nav"></nav>
 
-  <div class="contact-wrap">
-    <div class="section-inner" style="max-width:1040px;">
-      <div class="contact-grid">
+  <div class="ct-corpo">
+    <aside class="ct-lado">
+      <h1 data-i18n="ctH2">Receber dossier ou<br/>agendar visita privada</h1>
+      <p class="ct-sub" data-i18n="ctP">Diga-nos que imóvel lhe interessa e o que procura. Respondemos normalmente em poucas horas.</p>
+      <ul class="ct-lista">
+        <li><span class="k">WhatsApp</span><a id="ct-wa-num" class="v" href="#" target="_blank" rel="noopener">+351 918 536 823</a></li>
+        <li><span class="k">Email</span><a class="v" href="mailto:geral@swilan.com">geral@swilan.com</a></li>
+        <li><span class="k" data-i18n="ctSede">Sede</span><span class="v">R. da Pedra do Cão 440, 5.º andar<br/>4400-396 Canidelo, Vila Nova de Gaia</span></li>
+      </ul>
+      <div class="ct-mapa"><iframe src="https://maps.google.com/maps?q=R.%20da%20Pedra%20do%20C%C3%A3o%20440%2C%204400-396%20Canidelo&amp;z=15&amp;output=embed" loading="lazy" title="Sede da SWILAN, Canidelo" allowfullscreen></iframe></div>
+      <div class="ct-ligs"><a href="processo.html" data-i18n="ct2LigProc">Como funciona a compra</a><a href="faq.html" data-i18n="ct2LigFaq">Perguntas frequentes</a></div>
+    </aside>
 
-        <!-- INFO -->
-        <div class="contact-info reveal">
-          <span class="eyebrow" data-i18n="ctEyebrow">Contacto</span>
-          <h2 data-i18n="ctH2">Receber dossier ou<br/>agendar visita privada</h2>
-          <p style="opacity:.72;margin:1rem 0 2rem;line-height:1.7;font-size:.95rem;" data-i18n="ctP">Diga-nos que imóvel lhe interessa e o que procura. Respondemos normalmente em poucas horas.</p>
-
-          <div class="contact-item">
-            <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-            <div><div class="label">Email</div><div class="val">geral@swilan.com</div></div>
-          </div>
-          <div class="contact-item">
-            <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-            <div><div class="label" data-i18n="ctSede">Sede</div><div class="val">R. da Pedra do Cão 440, 5.º andar · 4400-396 Canidelo, V. N. Gaia</div></div>
-          </div>
-          <div class="contact-item">
-            <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
-            <div><div class="label">NIF</div><div class="val">518637891</div></div>
-          </div>
-
-          <div style="margin-top:2rem;">
-            <p style="font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;opacity:.5;margin-bottom:1rem;" data-i18n="waDirecto">ou fale diretamente</p>
-            <a id="wa-cta" href="#" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.6rem;background:#25D366;color:#fff;padding:.85rem 1.8rem;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;">
-              <svg width="16" height="16" fill="white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.526 5.845L.057 23.886l6.187-1.452A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.81 9.81 0 01-5.007-1.372l-.36-.213-3.672.862.877-3.581-.234-.369A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
-              <span data-i18n="ctaWa">Falar no WhatsApp</span>
-            </a>
-          </div>
+    <div class="ct-form">
+      <form id="contact-form" novalidate class="qform">
+        <div class="full"><label class="field-label" for="f-nome" data-i18n="lblNome">Nome</label>
+          <input id="f-nome" type="text" name="nome" class="form-input" required autocomplete="name"/></div>
+        <div><label class="field-label" for="f-email" data-i18n="lblEmail">Email</label>
+          <input id="f-email" type="email" name="email" class="form-input" required autocomplete="email"/></div>
+        <div><label class="field-label" for="f-tel" data-i18n="ct2Tel">Telefone ou WhatsApp (opcional)</label>
+          <input id="f-tel" type="tel" name="telefone" class="form-input" autocomplete="tel"/></div>
+        <div><label class="field-label" for="f-imovel" data-i18n="lblImovel">Imóvel de interesse</label>
+          <select id="f-imovel" name="imovel" class="form-input" required style="cursor:pointer;appearance:none;">
+            <option value="" data-i18n="optSelImovel">Selecione o imóvel</option>
+            <option value="gaia-c" data-i18n="ct2OC">Gaia · Fração C</option>
+            <option value="gaia-d" data-i18n="ct2OD">Gaia · Fração D</option>
+            <option value="axis-t0" data-i18n="gz2OptA0">Áxis · Estúdio T0</option>
+            <option value="axis-t1" data-i18n="gz2OptA1">Áxis · Apartamento T1</option>
+            <option value="raizes-t0" data-i18n="ct2OR0">Raízes · Estúdio T0</option>
+            <option value="raizes-t1" data-i18n="ct2OR1">Raízes · Apartamento T1</option>
+            <option value="comparar" data-i18n="ct2OComp">Ainda estou a comparar</option>
+          </select></div>
+        <div><label class="field-label" for="f-pedido" data-i18n="lblPedido">Pedido</label>
+          <select id="f-pedido" name="pedido" class="form-input" required style="cursor:pointer;appearance:none;">
+            <option value="" data-i18n="optSelecione">Selecione</option>
+            <option value="Receber dossier" data-i18n="ped1">Receber dossier</option>
+            <option value="Agendar visita privada" data-i18n="ped6">Agendar visita privada</option>
+            <option value="Entrar na lista privada" data-i18n="ped4">Entrar na lista privada</option>
+            <option value="Falar com responsável" data-i18n="ped3">Falar com responsável</option>
+          </select></div>
+        <div class="full"><label class="field-label" for="f-msg" data-i18n="lblMsg">Mensagem (opcional)</label>
+          <textarea id="f-msg" name="mensagem" rows="4" class="form-input" style="resize:none;"></textarea></div>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" style="display:none;position:absolute;left:-9999px"/>
+        <div class="full rgpd-row">
+          <input id="f-rgpd" type="checkbox" name="rgpd" required/>
+          <label for="f-rgpd"><span data-i18n="rgpd1">Li e aceito a </span><a href="politica-privacidade.html"><span data-i18n="rgpd2">Política de Privacidade</span></a>.</label>
         </div>
-
-        <!-- FORM QUALIFICADO -->
-        <div class="reveal" style="transition-delay:.1s;">
-          <form id="contact-form" novalidate class="qform">
-            <div class="full"><label class="field-label" for="f-nome" data-i18n="lblNome">Nome</label>
-              <input id="f-nome" type="text" name="nome" class="form-input" required autocomplete="name"/></div>
-            <div><label class="field-label" for="f-email" data-i18n="lblEmail">Email</label>
-              <input id="f-email" type="email" name="email" class="form-input" required autocomplete="email"/></div>
-            <div><label class="field-label" for="f-tel" data-i18n="lblTel">Telefone / WhatsApp</label>
-              <input id="f-tel" type="tel" name="telefone" class="form-input" required autocomplete="tel"/></div>
-
-            <div class="full"><label class="field-label" for="f-imovel" data-i18n="lblImovel">Imóvel de interesse</label>
-              <select id="f-imovel" name="imovel" class="form-input" required style="cursor:pointer;appearance:none;">
-                <option value="" data-i18n="optSelImovel">Selecione o imóvel</option>
-                <option value="gaia-c">Gaia — Fração C</option>
-                <option value="gaia-d">Gaia — Fração D</option>
-                <option value="axis-t0">Áxis — Estúdio T0</option>
-                <option value="axis-t1">Áxis — Apartamento T1</option>
-                <option value="raizes-t0">Raízes — Estúdio T0</option>
-                <option value="raizes-t1">Raízes — Apartamento T1</option>
-                <option value="comparar" data-i18n="optComparar">Ainda estou a comparar</option>
-              </select></div>
-
-            <div><label class="field-label" for="f-obj" data-i18n="lblObjetivo">Objetivo</label>
-              <select id="f-obj" name="objetivo" class="form-input" required style="cursor:pointer;appearance:none;">
-                <option value="" data-i18n="optSelecione">Selecione</option>
-                <option value="Habitação própria" data-i18n="obj1">Habitação própria</option>
-                <option value="Segunda habitação" data-i18n="obj2">Segunda habitação</option>
-                <option value="Investimento patrimonial" data-i18n="obj3">Investimento patrimonial</option>
-                <option value="Compra para revenda" data-i18n="obj4">Compra para revenda</option>
-                <option value="Ainda estou a analisar" data-i18n="obj5">Ainda estou a analisar</option>
-              </select></div>
-
-            <div><label class="field-label" for="f-prazo" data-i18n="lblPrazo">Prazo de decisão</label>
-              <select id="f-prazo" name="prazo" class="form-input" style="cursor:pointer;appearance:none;">
-                <option value="" data-i18n="optSelecione">Selecione</option>
-                <option value="Imediato" data-i18n="prz1">Imediato</option>
-                <option value="Até 30 dias" data-i18n="prz2">Até 30 dias</option>
-                <option value="3 a 6 meses" data-i18n="prz3">3 a 6 meses</option>
-                <option value="Apenas a recolher informação" data-i18n="prz4">Apenas a recolher informação</option>
-              </select></div>
-
-            <div><label class="field-label" for="f-fin" data-i18n="lblFin">Financiamento</label>
-              <select id="f-fin" name="financiamento" class="form-input" style="cursor:pointer;appearance:none;">
-                <option value="" data-i18n="optSelecione">Selecione</option>
-                <option value="Compra sem financiamento" data-i18n="fin1">Compra sem financiamento</option>
-                <option value="Financiamento aprovado" data-i18n="fin2">Financiamento aprovado</option>
-                <option value="Financiamento em análise" data-i18n="fin3">Financiamento em análise</option>
-                <option value="Ainda não sei" data-i18n="fin4">Ainda não sei</option>
-              </select></div>
-
-            <div class="full"><label class="field-label" for="f-pedido" data-i18n="lblPedido">Pedido</label>
-              <select id="f-pedido" name="pedido" class="form-input" required style="cursor:pointer;appearance:none;">
-                <option value="" data-i18n="optSelecione">Selecione</option>
-                <option value="Receber dossier" data-i18n="ped1">Receber dossier</option>
-                <option value="Agendar visita privada" data-i18n="ped6">Agendar visita privada</option>
-                <option value="Entrar na lista privada (Gaia)" data-i18n="ped7">Entrar na lista privada (Gaia)</option>
-                <option value="Falar com responsável" data-i18n="ped3">Falar com responsável</option>
-              </select></div>
-
-            <div class="full"><label class="field-label" for="f-msg" data-i18n="lblMsg">Mensagem (opcional)</label>
-              <textarea id="f-msg" name="mensagem" rows="3" class="form-input" style="resize:none;"></textarea></div>
-
-            <input type="text" name="website" tabindex="-1" autocomplete="off" style="display:none;position:absolute;left:-9999px"/>
-
-            <div class="full rgpd-row">
-              <input id="f-rgpd" type="checkbox" name="rgpd" required/>
-              <label for="f-rgpd"><span data-i18n="rgpd1">Li e aceito a </span><a href="politica-privacidade.html"><span data-i18n="rgpd2">Política de Privacidade</span></a>.</label>
-            </div>
-
-            <button type="submit" class="btn btn-gold full" style="padding:1rem;" data-i18n="btnEnviarPedido">Enviar pedido</button>
-            <div id="form-msg" class="full"></div>
-          </form>
-        </div>
-
-      </div>
+        <button type="submit" class="btn btn-gold full" style="padding:1rem;" data-i18n="btnEnviarPedido">Enviar pedido</button>
+        <div id="form-msg" class="full"></div>
+      </form>
     </div>
   </div>
 
@@ -168,8 +109,8 @@
   <script src="js/animations.js" defer></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
-      const el = document.getElementById('wa-cta');
-      if (el) el.href = waUrl(t('waMsg'));
+      const u = waUrl(t('waMsg'));
+      ['ct-wa-num'].forEach(id => { const el = document.getElementById(id); if (el) el.href = u; });
     });
   </script>
   <script data-goatcounter="https://swilan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

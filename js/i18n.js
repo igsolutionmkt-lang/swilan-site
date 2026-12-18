@@ -257,7 +257,7 @@ const I18N = {
     // ── CONTACTO ──────────────────────────────
     ctEyebrow:"Contacto",
     ctH2:"Receber dossier ou\nagendar visita privada",
-    ctP:"Diga-nos que imóvel lhe interessa e o que procura. Respondemos normalmente em poucas horas.",
+    ctP:"Diga-nos que imóvel lhe interessa e o que procura. Respondemos normalmente em poucas horas.",ct2Tel:"Telefone ou WhatsApp (opcional)",ct2OC:"Gaia · Fração C",ct2OD:"Gaia · Fração D",ct2OR0:"Raízes · Estúdio T0",ct2OR1:"Raízes · Apartamento T1",ct2OComp:"Ainda estou a comparar",ct2LigProc:"Como funciona a compra",ct2LigFaq:"Perguntas frequentes",
     ctSede:"Sede",
 
     // ── SOBRE ─────────────────────────────────
@@ -594,7 +594,7 @@ const I18N = {
     dsLgpdNote:"By submitting this form you authorise the processing of your data to answer your enquiry and send the requested dossier. See the ",
     ctEyebrow:"Contact",
     ctH2:"Request a dossier or\nbook a private viewing",
-    ctP:"Tell us which property interests you and what you are looking for. We usually reply within a few hours.",
+    ctP:"Tell us which property interests you and what you are looking for. We usually reply within a few hours.",ct2Tel:"Phone or WhatsApp (optional)",ct2OC:"Gaia · Unit C",ct2OD:"Gaia · Unit D",ct2OR0:"Raízes · T0 studio",ct2OR1:"Raízes · T1 apartment",ct2OComp:"Still comparing",ct2LigProc:"How buying works",ct2LigFaq:"Frequently asked questions",
     ctSede:"Head office",
     sbQuemH2:"SWILAN sells a small number of properties in Vila Nova de Gaia and Gondomar directly.",
     sbQuemP:"We work with a few properties at a time, so we know each one well and can answer every question in detail.",
@@ -925,7 +925,7 @@ const I18N = {
     dsLgpdNote:"Al enviar este formulario autoriza el tratamiento de sus datos para responder a su solicitud y enviar el dossier. Consulte la ",
     ctEyebrow:"Contacto",
     ctH2:"Recibir dossier o\nconcertar visita privada",
-    ctP:"Díganos qué inmueble le interesa y qué busca. Normalmente respondemos en pocas horas.",
+    ctP:"Díganos qué inmueble le interesa y qué busca. Normalmente respondemos en pocas horas.",ct2Tel:"Teléfono o WhatsApp (opcional)",ct2OC:"Gaia · Unidad C",ct2OD:"Gaia · Unidad D",ct2OR0:"Raízes · Estudio T0",ct2OR1:"Raízes · Apartamento T1",ct2OComp:"Aún estoy comparando",ct2LigProc:"Cómo funciona la compra",ct2LigFaq:"Preguntas frecuentes",
     ctSede:"Sede",
     sbQuemH2:"SWILAN vende directamente un pequeño número de inmuebles en Vila Nova de Gaia y Gondomar.",
     sbQuemP:"Trabajamos con pocos inmuebles a la vez, para conocer bien cada uno y responder con detalle a quien pregunta.",
