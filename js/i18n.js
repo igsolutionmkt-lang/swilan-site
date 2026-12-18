@@ -176,7 +176,7 @@ const I18N = {
     // ── ÁXIS RESIDENCIAL ──────────────────────
     gzIstate:"Vila Nova de Gaia · 4 imóveis",
     gzAxH2:"Viver perto do Douro, num edifício de 1930",
-    gzAxP:"Um edifício de 1930 em reabilitação total, com a fachada preservada e 13 apartamentos novos, a cerca de 1 km da estação de Gaia-Devesas e do Cais de Gaia. Entrega prevista para abril de 2027.",
+    gzAxP:"Um edifício de 1930 em reabilitação total, com a fachada preservada e 13 apartamentos novos, a cerca de 1 km da estação de Gaia-Devesas e do Cais de Gaia. Entrega prevista para abril de 2027.",gz2VerCasas:"Ver as quatro casas",gz2SdSitio:"Canidelo, a 5 minutos a pé da praia de Lavadores",gz2KBox:"Lugares em box por casa",gz2KEntrega:"Entrega",gz2CdH3:"Fração C ou Fração D?",gz2CdP:"As duas ficam no piso 1 do mesmo edifício. A D tem mais terraço e mais área total; a C tem mais uma casa de banho.",gz2Abp:"Área bruta privativa",gz2ATotal:"Área total",gz2AxSitio:"Rua de Vera Cruz, a cerca de 1 km do Cais de Gaia",gz2AxLista:"O preço é sob consulta. Quem entra na lista de interessados recebe primeiro as novidades da obra.",gz2KFach:"Fachada preservada",gz2KApts:"Apartamentos novos",gz2PedH2:"Peça o dossier ou entre na lista",gz2PedP:"Escolha a casa e deixe o contacto. Nas Frações C e D enviamos o dossier; no Áxis, fica na lista de interessados.",gz2VerGond:"Ver também as casas em Gondomar →",gz2OptA0:"Áxis · Estúdio T0",gz2OptA1:"Áxis · Apartamento T1",gz2PedBtn:"Enviar pedido",
     gzA0Tag:"Estúdio T0 · Entrega prevista 2027",
     gzA0H3:"Estúdio compacto com cozinha equipada",
     gzA0Spec1:"32,90 m² · zona de estar com sofá-cama",
@@ -517,7 +517,7 @@ const I18N = {
     // ── ÁXIS RESIDENCIAL ──────────────────────
     gzIstate:"Vila Nova de Gaia · 4 properties",
     gzAxH2:"Living near the Douro, in a 1930 building",
-    gzAxP:"A 1930 building undergoing full restoration, with its façade preserved and 13 new apartments, about 1 km from Gaia-Devesas station and Cais de Gaia. Expected delivery in April 2027.",
+    gzAxP:"A 1930 building undergoing full restoration, with its façade preserved and 13 new apartments, about 1 km from Gaia-Devesas station and Cais de Gaia. Expected delivery in April 2027.",gz2VerCasas:"See the four homes",gz2SdSitio:"Canidelo, a 5-minute walk from Lavadores beach",gz2KBox:"Garage boxes per home",gz2KEntrega:"Handover",gz2CdH3:"Unit C or Unit D?",gz2CdP:"Both are on the first floor of the same building. D has more terrace and more total area; C has one more bathroom.",gz2Abp:"Gross private area",gz2ATotal:"Total area",gz2AxSitio:"Rua de Vera Cruz, about 1 km from Cais de Gaia",gz2AxLista:"Price on request. Those on the interest list are the first to hear about the works.",gz2KFach:"Preserved façade",gz2KApts:"New apartments",gz2PedH2:"Request the dossier or join the list",gz2PedP:"Choose the home and leave your details. For Units C and D we send the dossier; for Áxis, you join the interest list.",gz2VerGond:"See also the homes in Gondomar →",gz2OptA0:"Áxis · T0 studio",gz2OptA1:"Áxis · T1 apartment",gz2PedBtn:"Send request",
     gzA0Tag:"T0 Studio · Delivery 2027",
     gzA0H3:"Compact studio with fitted kitchen",
     gzA0Spec1:"32.90 m² · living area with sofa bed",
@@ -848,7 +848,7 @@ const I18N = {
     // ── ÁXIS RESIDENCIAL ──────────────────────
     gzIstate:"Vila Nova de Gaia · 4 inmuebles",
     gzAxH2:"Vivir cerca del Duero, en un edificio de 1930",
-    gzAxP:"Un edificio de 1930 en rehabilitación integral, con la fachada conservada y 13 apartamentos nuevos, a unos 1 km de la estación de Gaia-Devesas y del Cais de Gaia. Entrega prevista en abril de 2027.",
+    gzAxP:"Un edificio de 1930 en rehabilitación integral, con la fachada conservada y 13 apartamentos nuevos, a unos 1 km de la estación de Gaia-Devesas y del Cais de Gaia. Entrega prevista en abril de 2027.",gz2VerCasas:"Ver las cuatro viviendas",gz2SdSitio:"Canidelo, a 5 minutos a pie de la playa de Lavadores",gz2KBox:"Plazas en box por vivienda",gz2KEntrega:"Entrega",gz2CdH3:"¿Unidad C o Unidad D?",gz2CdP:"Las dos están en la planta 1 del mismo edificio. La D tiene más terraza y más superficie total; la C tiene un baño más.",gz2Abp:"Superficie bruta privativa",gz2ATotal:"Superficie total",gz2AxSitio:"Rua de Vera Cruz, a cerca de 1 km del Cais de Gaia",gz2AxLista:"Precio a consultar. Quien entra en la lista de interesados recibe primero las novedades de la obra.",gz2KFach:"Fachada conservada",gz2KApts:"Apartamentos nuevos",gz2PedH2:"Pida el dossier o entre en la lista",gz2PedP:"Elija la vivienda y deje su contacto. En las Unidades C y D le enviamos el dossier; en el Áxis, entra en la lista de interesados.",gz2VerGond:"Ver también las viviendas en Gondomar →",gz2OptA0:"Áxis · Estudio T0",gz2OptA1:"Áxis · Apartamento T1",gz2PedBtn:"Enviar solicitud",
     gzA0Tag:"Estudio T0 · Entrega prevista 2027",
     gzA0H3:"Estudio compacto con cocina equipada",
     gzA0Spec1:"32,90 m² · zona de estar con sofá cama",
