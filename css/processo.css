@@ -1,0 +1,35 @@
+/* Pagina Processo (dez/2026). Usa tambem css/imovel.css (body.v2, botoes, aviso de cookies). */
+.pr-topo{max-width:1360px;margin:0 auto;padding:8.5rem 2rem 2rem;}
+.pr-topo h1{font-size:clamp(2.6rem,5vw,4.2rem);line-height:1.05;}
+.pr-topo p{font-size:1.15rem;line-height:1.6;color:rgba(14,28,43,.75);margin-top:1rem;max-width:58ch;}
+
+/* Os 4 passos: numero grande, titulo, texto curto e o detalhe */
+.passos{max-width:1360px;margin:0 auto;padding:1.5rem 2rem 4.5rem;list-style:none;}
+.passo{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1.4fr);gap:2.5rem;align-items:baseline;padding:2.1rem 0;border-top:1px solid rgba(14,28,43,.14);}
+.passo .n{font-family:'Cormorant Garamond',serif;font-size:3.2rem;line-height:1;color:var(--gold);font-variant-numeric:lining-nums;}
+.passo h2{font-size:1.9rem;line-height:1.15;}
+.passo p{font-size:1.05rem;line-height:1.75;color:rgba(14,28,43,.78);}
+.passo p + p{margin-top:.5rem;color:rgba(14,28,43,.62);}
+.pr-nota{max-width:1360px;margin:-2.5rem auto 0;padding:0 2rem 4rem;font-size:.85rem;color:rgba(14,28,43,.55);}
+@media(max-width:860px){.passo{grid-template-columns:60px minmax(0,1fr);gap:.4rem 1.2rem;}.passo .n{font-size:2.4rem;grid-row:span 2;}.passos,.pr-topo{padding-left:1.25rem;padding-right:1.25rem;}.pr-topo{padding-top:7rem;}.pr-nota{padding:0 1.25rem 3rem;}}
+
+/* Depende da casa */
+.pr-casas{background:var(--sand);}
+.pr-casas .in{max-width:1360px;margin:0 auto;padding:4.5rem 2rem;}
+.pr-casas > .in > h2{font-size:clamp(2rem,3.4vw,2.9rem);}
+.pr-casas .cols{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-top:1.8rem;}
+.pr-casas .col{background:#fff;border:1px solid var(--line);padding:2rem 2.2rem;}
+.pr-casas h3{font-size:1.9rem;line-height:1.15;}
+.pr-casas p{font-size:1.05rem;line-height:1.75;color:rgba(14,28,43,.78);margin-top:.8rem;}
+.pr-casas .ligs{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-top:1.2rem;}
+.pr-casas .ligs a{font-size:.92rem;color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:.15rem;}
+@media(max-width:860px){.pr-casas .cols{grid-template-columns:1fr;}.pr-casas .in{padding:3.5rem 1.25rem;}.pr-casas .col{padding:1.6rem 1.4rem;}}
+
+/* Fecho (igual ao do portfolio e da Sobre) */
+.fecho{background:var(--navy);}
+.fecho .in{max-width:1360px;margin:0 auto;padding:4rem 2rem;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:2rem 3rem;}
+.fecho h2{color:var(--cream);font-size:clamp(1.9rem,3vw,2.6rem);line-height:1.15;max-width:20ch;}
+.fecho p{color:rgba(247,243,236,.7);font-size:1.05rem;line-height:1.7;margin-top:1rem;max-width:48ch;}
+.fecho .acoes{display:flex;flex-wrap:wrap;gap:.7rem;}
+.fecho .btn-claro svg{margin-right:.45rem;vertical-align:-3px;}
+@media(max-width:640px){.fecho .in{padding:3.5rem 1.25rem;}}

@@ -41,74 +41,69 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="css/style.css"/>
-  <style>
-    .proc-head { padding: 9rem 2rem 4rem; text-align:center; background:var(--navy); }
-    .proc-head .eyebrow { color:var(--gold); }
-    .proc-head h1 { font-family:'Cormorant Garamond',serif; color:var(--cream); font-size:clamp(2.2rem,5vw,3.8rem); font-weight:300; }
-  </style>
+  <link rel="stylesheet" href="css/imovel.css"/>
+  <link rel="stylesheet" href="css/processo.css"/>
 </head>
-<body data-page="processo">
+<body data-page="processo" class="v2">
   <nav id="nav"></nav>
 
-  <div class="proc-head">
-    <span class="eyebrow" data-i18n="prEyebrow">Processo</span>
+  <header class="pr-topo">
     <h1 data-i18n="prH1">Como funciona</h1>
-  </div>
+    <p data-i18n="prSubV2">Do primeiro contacto à escritura: o que acontece em cada passo e o que muda de casa para casa.</p>
+  </header>
 
-  <!-- 4 PASSOS -->
-  <section class="section">
-    <div class="section-inner">
-      <div class="steps">
-        <div class="step reveal"><div class="step-n">01</div><h4 data-i18n="prStep1T">Escolha o imóvel</h4><p data-i18n="prStep1P">Selecione no portfólio a unidade que corresponde ao que procura.</p></div>
-        <div class="step reveal" style="transition-delay:.1s"><div class="step-n">02</div><h4 data-i18n="prStep2T">Peça o dossier</h4><p data-i18n="prStep2P">Receba o dossier privado com detalhes, plantas e documentação disponível.</p></div>
-        <div class="step reveal" style="transition-delay:.2s"><div class="step-n">03</div><h4 data-i18n="prStep3T">Agende uma visita</h4><p data-i18n="prStep3P">Visita presencial, chamada ou reunião privada, conforme o imóvel.</p></div>
-        <div class="step reveal" style="transition-delay:.3s"><div class="step-n">04</div><h4 data-i18n="prStep4T">Decida</h4><p data-i18n="prStep4P">Proposta, compra ou manifestação de interesse, com acompanhamento.</p></div>
-      </div>
-    </div>
-  </section>
+  <ol class="passos">
+    <li class="passo">
+      <span class="n">01</span>
+      <h2 data-i18n="prStep1T">Escolha o imóvel</h2>
+      <div><p data-i18n="prStep1P">Selecione no portfólio a unidade que corresponde ao que procura.</p><p data-i18n="prD1P">Pelo formulário de contacto ou por WhatsApp, indicando o imóvel de interesse e o seu objetivo.</p></div>
+    </li>
+    <li class="passo">
+      <span class="n">02</span>
+      <h2 data-i18n="prStep2T">Peça o dossier</h2>
+      <div><p data-i18n="prStep2P">Receba o dossier privado com detalhes, plantas e documentação disponível.</p><p data-i18n="prD2P">Enviamos o dossier do imóvel, com plantas, áreas, características e a documentação que existe.</p></div>
+    </li>
+    <li class="passo">
+      <span class="n">03</span>
+      <h2 data-i18n="prStep3T">Agende uma visita</h2>
+      <div><p data-i18n="prStep3P">Visita presencial, chamada ou reunião privada, conforme o imóvel.</p><p data-i18n="prD3P">Nas obras em curso, a visita é ao local, com apresentação do projeto e das plantas.</p></div>
+    </li>
+    <li class="passo">
+      <span class="n">04</span>
+      <h2 data-i18n="prStep4T">Decida</h2>
+      <div><p data-i18n="prStep4P">Proposta, compra ou manifestação de interesse, com acompanhamento.</p><p data-i18n="prD4P">Respondemos a todas as perguntas até à escritura ou à entrega.</p></div>
+    </li>
+  </ol>
+  <p class="pr-nota" data-i18n="prNote">Algumas características são apresentadas mediante confirmação documental. A informação completa de cada imóvel é disponibilizada no respetivo dossier.</p>
 
-  <!-- DETALHE -->
-  <section class="section section--dark">
-    <div class="section-inner">
-      <div class="cols-3">
-        <div class="moment reveal">
-          <h3 style="color:var(--cream);" data-i18n="prD1H">Como pedir informação</h3>
-          <p data-i18n="prD1P">Pelo formulário de contacto ou por WhatsApp, indicando o imóvel de interesse e o seu objetivo.</p>
+  <section class="pr-casas">
+    <div class="in">
+      <h2 data-i18n="prCasaH2">Depende da casa</h2>
+      <div class="cols">
+        <div class="col">
+          <h3 data-i18n="prGaiaH3">Frações C e D, em Gaia</h3>
+          <p data-i18n="prGaiaP">Estão em obra, com data de entrega a confirmar. Peça o dossier e marque a visita ao local.</p>
+          <div class="ligs"><a href="gaia.html" data-i18n="prVerGaia">Ver as Frações C e D →</a></div>
         </div>
-        <div class="moment reveal" style="transition-delay:.1s">
-          <h3 style="color:var(--cream);" data-i18n="prD2H">Como receber o dossier</h3>
-          <p data-i18n="prD2P">Enviamos o dossier do imóvel, com plantas, áreas, características e a documentação que existe.</p>
-        </div>
-        <div class="moment reveal" style="transition-delay:.2s">
-          <h3 style="color:var(--cream);" data-i18n="prD3H">Como marcar visita</h3>
-          <p data-i18n="prD3P">Nas obras em curso, a visita é ao local, com apresentação do projeto e das plantas.</p>
-        </div>
-        <div class="moment reveal">
-          <h3 style="color:var(--cream);" data-i18n="prD4H">Acompanhamento</h3>
-          <p data-i18n="prD4P">Respondemos a todas as perguntas até à escritura ou à entrega.</p>
-        </div>
-        <div class="moment reveal" style="transition-delay:.1s">
-          <h3 style="color:var(--cream);" data-i18n="prD5H">Lista de interessados</h3>
-          <p data-i18n="prD5P">Para os imóveis ainda em obra, as Frações C e D e o Áxis Residencial, pode entrar na lista e receber primeiro as novidades.</p>
-        </div>
-        <div class="moment reveal" style="transition-delay:.2s">
-          <h3 style="color:var(--cream);" data-i18n="prD6H">Atualizações de obra</h3>
+        <div class="col">
+          <h3>Áxis · Raízes</h3>
+          <p data-i18n="prD5P">No Áxis (entrega prevista em abril de 2027) e no Raízes (escritura prevista para 2030), entre na lista de interessados e receba primeiro as novidades.</p>
           <p data-i18n="prD6P">Quem está na lista recebe notícias da obra sempre que há avanços.</p>
+          <div class="ligs"><a href="axis-t0.html" data-i18n="prVerAxis">Ver o Áxis →</a><a href="gondomar.html" data-i18n="prVerRaizes">Ver o Raízes →</a></div>
         </div>
       </div>
-      <p style="text-align:center;color:rgba(247,243,236,.55);font-size:.85rem;margin-top:3rem;max-width:680px;margin-left:auto;margin-right:auto;" data-i18n="prNote">Algumas características são apresentadas mediante confirmação documental. A informação completa de cada imóvel é disponibilizada no respetivo dossier.</p>
     </div>
   </section>
 
-  <!-- CTA -->
-  <section class="section">
-    <div class="cta-final reveal">
-      <span class="eyebrow" data-i18n="shProximoPasso">Próximo passo</span>
-      <h2 data-i18n="prCtaH2">Comece pelo dossier do imóvel que lhe interessa</h2>
-      <p data-i18n="prCtaP">Diga-nos o imóvel e o que procura. Enviamos o dossier e combinamos o passo seguinte.</p>
-      <div class="btn-row center">
+  <section class="fecho">
+    <div class="in">
+      <div>
+        <h2 data-i18n="prCtaH2">Comece pelo dossier do imóvel que lhe interessa</h2>
+        <p data-i18n="prCtaP">Diga-nos o imóvel e o que procura. Enviamos o dossier e combinamos o passo seguinte.</p>
+      </div>
+      <div class="acoes">
         <a href="dossier.html" class="btn btn-gold" data-i18n="cardDossier">Receber dossier</a>
-        <a href="contacto.html" class="btn" style="border:1px solid var(--gold);color:var(--gold);" data-i18n="ctaVisita">Agendar visita privada</a>
+        <a id="cta-wa" href="#" target="_blank" rel="noopener" class="btn btn-claro"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.526 5.845L.057 23.886l6.187-1.452A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.81 9.81 0 01-5.007-1.372l-.36-.213-3.672.862.877-3.581-.234-.369A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg><span data-i18n="ctaWa">Falar no WhatsApp</span></a>
       </div>
     </div>
   </section>
@@ -120,6 +115,11 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
   <script src="js/animations.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const el = document.getElementById('cta-wa'); if (el) el.href = waUrl(t('waIndex'));
+    });
+  </script>
   <script data-goatcounter="https://swilan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -25,7 +25,7 @@ const I18N = {
     cardDossier:    "Receber dossier",
     entregaLabel:   "Entrega",
     entregaImediata:"Disponível",
-    ctaVisita:      "Agendar visita privada",
+
     ctaWa:          "Falar no WhatsApp",
     ctaLista:       "Entrar na lista privada de interessados",
     ctaObra:        "Receber atualizações da obra",
@@ -95,7 +95,7 @@ const I18N = {
     // ── Secções comuns ────────────────────────
     shVideoEyebrow:"Vídeo",
     shPlanta:"Planta",
-    shProximoPasso:"Próximo passo",
+
     shCom1:"Ginásio privado equipado",
     shCom2:"Estacionamento subterrâneo privado",
     shCom3:"Pontos de carregamento para veículos elétricos",
@@ -163,7 +163,7 @@ const I18N = {
     gcFormH2:"Receber dossier da Fração C",
     gcFormNote:"Deixe o contacto e enviamos o dossier e as notícias da obra.",
     gcSeeOther:"Ver também a Fração D →",
-    v2Label:"Fração C · Sal D'Ouro Coast, Canidelo", v2Wc:"Casas de banho", v2Piso:"Piso", v2Cert:"Certificado energético", v2Fotos:"Ver todas as imagens", v2Sala:"Sala e cozinha, em open space", v2Suite:"Suíte com closet", v2Quarto:"Segundo quarto", v2Terr:"Terraço privativo com piscina", v2Gar:"Estacionamento em box", v2Praia:"Praia do Cabedelo", v2Porto:"Centro do Porto", v2GaiaCentro:"Centro de Gaia", v2DistNota:"Tempos de deslocação indicados pelo promotor.", v2Ilustr:"Imagens ilustrativas.", v2Condo:"O condomínio", v2Final:"A confirmar", v2LabelD:"Fração D · Sal D'Ouro Coast, Canidelo", v2Abr27:"Abril de 2027", v2Pisos:"Pisos", v2Esc2030:"2.º semestre de 2030", v2Devesas:"Estação de Gaia-Devesas", v2Cais:"Cais de Gaia e rio Douro", v2GenTorres:"Metro General Torres", v2DistAprox:"Distâncias aproximadas.", v2Fracoes:"Frações à venda", hmVer:"Ver as 7 casas", hmVerEmp:"Ver o empreendimento →", hmSobre:"Conhecer a SWILAN →", hmG1P:"A 5 minutos a pé da praia de Lavadores. Duas frações T2 com terraço e piscina privativos.", hmG2P:"Edifício de 1930 reabilitado, perto do Cais de Gaia. Um estúdio e um T1, com entrega prevista em abril de 2027.", hmG3P:"Condomínio fechado com piscina, a cerca de 200 m do metro. Dois estúdios e um T1, com escritura prevista para 2030.", nmGaiaC:"Fração C", nmGaiaD:"Fração D", nmAxisT0:"Estúdio T0", nmAxisT1:"Apartamento T1", nmRaizesT0:"Estúdio T0", nmRaizesT1:"Apartamento T1", hlGaiaC:"Terraço privativo 136 m² com piscina · 2 lugares em box", hlGaiaD:"Terraço privativo 203 m² com piscina · sala/cozinha 47 m² · 2 lugares em box", hlAxisT0:"Entrega prevista abril 2027 · 32,90 m² · edifício de 1930 reabilitado", hlAxisT1:"Entrega prevista abril 2027 · 32,30 m² · quarto de casal e escritório", hlRaizesT0:"2 frações iguais · 38 m² + varanda 4,80 m² · condomínio com piscina", hlRaizesT1:"52 m² + varanda 4,50 m² · quarto de casal · condomínio com piscina", flTodas:"Todas", tbH2:"Comparar as sete casas", tbCasa:"Casa", tbEmp:"Empreendimento", tbExterior:"Exterior", tbEntrega:"Entrega ou escritura", tbPreco:"Preço", tbTerr:"Terraço com piscina", tbNota:"Venda direta, sem intermediários. Nas frações de Gaia, a área indicada é a área bruta privativa. Áreas sujeitas a confirmação documental.", imSubV2:"Sete casas em Gaia e Gondomar, do estúdio de 32 m² ao T2 com piscina privativa. Venda direta, sem intermediários nem comissão de agência.", sbSubV2:"Uma empresa de Vila Nova de Gaia que vende diretamente sete casas, em Gaia e em Gondomar.", v3Dados:"Dados da empresa", v3Denom:"Denominação", v3Nif:"NIF", v3Sede:"Sede", v3Email:"Email", v3Tel:"Telefone e WhatsApp", v3VerCasas:"Ver as 7 casas →", v3VerProc:"Ver o processo de compra →", v3FalarWa:"Falar no WhatsApp →", v2Lista:"Entrar na lista de interessados", v2ListaCurta:"Lista de interessados",
+    v2Label:"Fração C · Sal D'Ouro Coast, Canidelo", v2Wc:"Casas de banho", v2Piso:"Piso", v2Cert:"Certificado energético", v2Fotos:"Ver todas as imagens", v2Sala:"Sala e cozinha, em open space", v2Suite:"Suíte com closet", v2Quarto:"Segundo quarto", v2Terr:"Terraço privativo com piscina", v2Gar:"Estacionamento em box", v2Praia:"Praia do Cabedelo", v2Porto:"Centro do Porto", v2GaiaCentro:"Centro de Gaia", v2DistNota:"Tempos de deslocação indicados pelo promotor.", v2Ilustr:"Imagens ilustrativas.", v2Condo:"O condomínio", v2Final:"A confirmar", v2LabelD:"Fração D · Sal D'Ouro Coast, Canidelo", v2Abr27:"Abril de 2027", v2Pisos:"Pisos", v2Esc2030:"2.º semestre de 2030", v2Devesas:"Estação de Gaia-Devesas", v2Cais:"Cais de Gaia e rio Douro", v2GenTorres:"Metro General Torres", v2DistAprox:"Distâncias aproximadas.", v2Fracoes:"Frações à venda", hmVer:"Ver as 7 casas", hmVerEmp:"Ver o empreendimento →", hmSobre:"Conhecer a SWILAN →", hmG1P:"A 5 minutos a pé da praia de Lavadores. Duas frações T2 com terraço e piscina privativos.", hmG2P:"Edifício de 1930 reabilitado, perto do Cais de Gaia. Um estúdio e um T1, com entrega prevista em abril de 2027.", hmG3P:"Condomínio fechado com piscina, a cerca de 200 m do metro. Dois estúdios e um T1, com escritura prevista para 2030.", nmGaiaC:"Fração C", nmGaiaD:"Fração D", nmAxisT0:"Estúdio T0", nmAxisT1:"Apartamento T1", nmRaizesT0:"Estúdio T0", nmRaizesT1:"Apartamento T1", hlGaiaC:"Terraço privativo 136 m² com piscina · 2 lugares em box", hlGaiaD:"Terraço privativo 203 m² com piscina · sala/cozinha 47 m² · 2 lugares em box", hlAxisT0:"Entrega prevista abril 2027 · 32,90 m² · edifício de 1930 reabilitado", hlAxisT1:"Entrega prevista abril 2027 · 32,30 m² · quarto de casal e escritório", hlRaizesT0:"2 frações iguais · 38 m² + varanda 4,80 m² · condomínio com piscina", hlRaizesT1:"52 m² + varanda 4,50 m² · quarto de casal · condomínio com piscina", flTodas:"Todas", tbH2:"Comparar as sete casas", tbCasa:"Casa", tbEmp:"Empreendimento", tbExterior:"Exterior", tbEntrega:"Entrega ou escritura", tbPreco:"Preço", tbTerr:"Terraço com piscina", tbNota:"Venda direta, sem intermediários. Nas frações de Gaia, a área indicada é a área bruta privativa. Áreas sujeitas a confirmação documental.", imSubV2:"Sete casas em Gaia e Gondomar, do estúdio de 32 m² ao T2 com piscina privativa. Venda direta, sem intermediários nem comissão de agência.", sbSubV2:"Uma empresa de Vila Nova de Gaia que vende diretamente sete casas, em Gaia e em Gondomar.", v3Dados:"Dados da empresa", v3Denom:"Denominação", v3Nif:"NIF", v3Sede:"Sede", v3Email:"Email", v3Tel:"Telefone e WhatsApp", v3VerCasas:"Ver as 7 casas →", v3VerProc:"Ver o processo de compra →", v3FalarWa:"Falar no WhatsApp →", v2Lista:"Entrar na lista de interessados", v2ListaCurta:"Lista de interessados", prSubV2:"Do primeiro contacto à escritura: o que acontece em cada passo e o que muda de casa para casa.", prCasaH2:"Depende da casa", prGaiaH3:"Frações C e D, em Gaia", prGaiaP:"Estão em obra, com data de entrega a confirmar. Peça o dossier e marque a visita ao local.", prVerGaia:"Ver as Frações C e D →", prVerAxis:"Ver o Áxis →", prVerRaizes:"Ver o Raízes →",
 
     // ── GAIA-D ────────────────────────────────
     gdH1:"T2 com terraço\ne piscina privativos",
@@ -285,23 +285,23 @@ const I18N = {
     btnDossierPriv:"Receber dossier privado",
 
     // ── PROCESSO ──────────────────────────────
-    prEyebrow:"Processo",
+
     prH1:"Como funciona",
     prStep1T:"Escolha o imóvel", prStep1P:"Selecione no portfólio a unidade que corresponde ao que procura.",
     prStep2T:"Peça o dossier",   prStep2P:"Receba o dossier privado com detalhes, plantas e documentação disponível.",
     prStep3T:"Agende uma visita",prStep3P:"Visita presencial, chamada ou reunião privada, conforme o imóvel.",
     prStep4T:"Decida",           prStep4P:"Proposta, compra ou manifestação de interesse, com acompanhamento.",
-    prD1H:"Como pedir informação",
+
     prD1P:"Pelo formulário de contacto ou por WhatsApp, indicando o imóvel de interesse e o seu objetivo.",
-    prD2H:"Como receber o dossier",
+
     prD2P:"Enviamos o dossier do imóvel, com plantas, áreas, características e a documentação que existe.",
-    prD3H:"Como marcar visita",
+
     prD3P:"Nas obras em curso, a visita é ao local, com apresentação do projeto e das plantas.",
-    prD4H:"Acompanhamento",
+
     prD4P:"Respondemos a todas as perguntas até à escritura ou à entrega.",
-    prD5H:"Lista de interessados",
-    prD5P:"Para os imóveis ainda em obra, as Frações C e D e o Áxis Residencial, pode entrar na lista e receber primeiro as novidades.",
-    prD6H:"Atualizações de obra",
+
+    prD5P:"No Áxis (entrega prevista em abril de 2027) e no Raízes (escritura prevista para 2030), entre na lista de interessados e receba primeiro as novidades.",
+
     prD6P:"Quem está na lista recebe notícias da obra sempre que há avanços.",
     prNote:"Algumas características são apresentadas mediante confirmação documental. A informação completa de cada imóvel é disponibilizada no respetivo dossier.",
     prCtaH2:"Comece pelo dossier do imóvel que lhe interessa",
@@ -404,7 +404,7 @@ const I18N = {
     navSobre:"About", navProcesso:"Process", navContacto:"Contact", navWa:"Chat on WhatsApp",
     estadoPronto:"Ready for sale", estadoConstrucao:"Delivery date to be confirmed", estadoLifestyle:"Algarve lifestyle",
     cardVer:"View details", cardDossier:"Request dossier", entregaLabel:"Delivery", entregaImediata:"Available",
-    ctaVisita:"Book a private viewing",
+
     ctaWa:"Chat on WhatsApp", ctaLista:"Join the private interest list", ctaObra:"Receive construction updates",
     ctaComparar:"Compare properties", stickyDossier:"Request dossier",
     btnVideo:"▶ Watch video", btnEnviarPedido:"Send request",
@@ -445,7 +445,7 @@ const I18N = {
     vVistaMar:"Sea view",
     shVideoEyebrow:"Video",
     shPlanta:"Floor plan",
-    shProximoPasso:"Next step",
+
     shCom1:"Fully equipped private gym",
     shCom2:"Private underground parking",
     shCom3:"Electric vehicle charging points",
@@ -506,7 +506,7 @@ const I18N = {
     gcFormH2:"Request the Unit C dossier",
     gcFormNote:"Leave your details and we will send the dossier and construction news.",
     gcSeeOther:"Also view Unit D →",
-    v2Label:"Unit C · Sal D'Ouro Coast, Canidelo", v2Wc:"Bathrooms", v2Piso:"Floor", v2Cert:"Energy rating", v2Fotos:"View all images", v2Sala:"Open-plan living room and kitchen", v2Suite:"Suite with walk-in closet", v2Quarto:"Second bedroom", v2Terr:"Private terrace with pool", v2Gar:"Private garage", v2Praia:"Cabedelo beach", v2Porto:"Porto city centre", v2GaiaCentro:"Gaia centre", v2DistNota:"Travel times as stated by the developer.", v2Ilustr:"Illustrative images.", v2Condo:"The building", v2Final:"To be confirmed", v2LabelD:"Unit D · Sal D'Ouro Coast, Canidelo", v2Abr27:"April 2027", v2Pisos:"Floors", v2Esc2030:"Second half of 2030", v2Devesas:"Gaia-Devesas station", v2Cais:"Gaia riverside and the Douro", v2GenTorres:"General Torres metro", v2DistAprox:"Approximate distances.", v2Fracoes:"Units for sale", hmVer:"See the 7 homes", hmVerEmp:"View the development →", hmSobre:"About SWILAN →", hmG1P:"A five-minute walk from Lavadores beach. Two T2 units with private terrace and pool.", hmG2P:"A 1930 building being restored, near Gaia riverside. A studio and a one-bedroom flat, due in April 2027.", hmG3P:"Gated community with pool, about 200 m from the metro. Two studios and a one-bedroom flat, deed planned for 2030.", nmGaiaC:"Unit C", nmGaiaD:"Unit D", nmAxisT0:"T0 studio", nmAxisT1:"One-bedroom flat", nmRaizesT0:"T0 studio", nmRaizesT1:"One-bedroom flat", hlGaiaC:"136 m² private terrace with pool · 2 garage spaces", hlGaiaD:"203 m² private terrace with pool · 47 m² living/kitchen · 2 garage spaces", hlAxisT0:"Due April 2027 · 32.90 m² · restored 1930 building", hlAxisT1:"Due April 2027 · 32.30 m² · double bedroom and study", hlRaizesT0:"2 identical units · 38 m² + 4.80 m² balcony · gated community with pool", hlRaizesT1:"52 m² + 4.50 m² balcony · double bedroom · gated community with pool", flTodas:"All", tbH2:"Compare the seven homes", tbCasa:"Home", tbEmp:"Development", tbExterior:"Outdoor space", tbEntrega:"Delivery or deed", tbPreco:"Price", tbTerr:"Terrace with pool", tbNota:"Sold directly, with no intermediaries. For the Gaia units, the area shown is the gross private area. Areas subject to documentary confirmation.", imSubV2:"Seven homes in Gaia and Gondomar, from a 32 m² studio to a T2 with a private pool. Sold directly, with no intermediaries and no agency fee.", sbSubV2:"A Vila Nova de Gaia company selling seven homes directly, in Gaia and Gondomar.", v3Dados:"Company details", v3Denom:"Company name", v3Nif:"Tax number (NIF)", v3Sede:"Registered office", v3Email:"Email", v3Tel:"Phone and WhatsApp", v3VerCasas:"See the 7 homes →", v3VerProc:"See the buying process →", v3FalarWa:"Chat on WhatsApp →", v2Lista:"Join the interest list", v2ListaCurta:"Interest list",
+    v2Label:"Unit C · Sal D'Ouro Coast, Canidelo", v2Wc:"Bathrooms", v2Piso:"Floor", v2Cert:"Energy rating", v2Fotos:"View all images", v2Sala:"Open-plan living room and kitchen", v2Suite:"Suite with walk-in closet", v2Quarto:"Second bedroom", v2Terr:"Private terrace with pool", v2Gar:"Private garage", v2Praia:"Cabedelo beach", v2Porto:"Porto city centre", v2GaiaCentro:"Gaia centre", v2DistNota:"Travel times as stated by the developer.", v2Ilustr:"Illustrative images.", v2Condo:"The building", v2Final:"To be confirmed", v2LabelD:"Unit D · Sal D'Ouro Coast, Canidelo", v2Abr27:"April 2027", v2Pisos:"Floors", v2Esc2030:"Second half of 2030", v2Devesas:"Gaia-Devesas station", v2Cais:"Gaia riverside and the Douro", v2GenTorres:"General Torres metro", v2DistAprox:"Approximate distances.", v2Fracoes:"Units for sale", hmVer:"See the 7 homes", hmVerEmp:"View the development →", hmSobre:"About SWILAN →", hmG1P:"A five-minute walk from Lavadores beach. Two T2 units with private terrace and pool.", hmG2P:"A 1930 building being restored, near Gaia riverside. A studio and a one-bedroom flat, due in April 2027.", hmG3P:"Gated community with pool, about 200 m from the metro. Two studios and a one-bedroom flat, deed planned for 2030.", nmGaiaC:"Unit C", nmGaiaD:"Unit D", nmAxisT0:"T0 studio", nmAxisT1:"One-bedroom flat", nmRaizesT0:"T0 studio", nmRaizesT1:"One-bedroom flat", hlGaiaC:"136 m² private terrace with pool · 2 garage spaces", hlGaiaD:"203 m² private terrace with pool · 47 m² living/kitchen · 2 garage spaces", hlAxisT0:"Due April 2027 · 32.90 m² · restored 1930 building", hlAxisT1:"Due April 2027 · 32.30 m² · double bedroom and study", hlRaizesT0:"2 identical units · 38 m² + 4.80 m² balcony · gated community with pool", hlRaizesT1:"52 m² + 4.50 m² balcony · double bedroom · gated community with pool", flTodas:"All", tbH2:"Compare the seven homes", tbCasa:"Home", tbEmp:"Development", tbExterior:"Outdoor space", tbEntrega:"Delivery or deed", tbPreco:"Price", tbTerr:"Terrace with pool", tbNota:"Sold directly, with no intermediaries. For the Gaia units, the area shown is the gross private area. Areas subject to documentary confirmation.", imSubV2:"Seven homes in Gaia and Gondomar, from a 32 m² studio to a T2 with a private pool. Sold directly, with no intermediaries and no agency fee.", sbSubV2:"A Vila Nova de Gaia company selling seven homes directly, in Gaia and Gondomar.", v3Dados:"Company details", v3Denom:"Company name", v3Nif:"Tax number (NIF)", v3Sede:"Registered office", v3Email:"Email", v3Tel:"Phone and WhatsApp", v3VerCasas:"See the 7 homes →", v3VerProc:"See the buying process →", v3FalarWa:"Chat on WhatsApp →", v2Lista:"Join the interest list", v2ListaCurta:"Interest list", prSubV2:"From first contact to the deed: what happens at each step, and what changes from home to home.", prCasaH2:"It depends on the home", prGaiaH3:"Units C and D, Gaia", prGaiaP:"Under construction, delivery date to be confirmed. Ask for the dossier and book a site visit.", prVerGaia:"See units C and D →", prVerAxis:"See Áxis →", prVerRaizes:"See Raízes →",
     gdH1:"T2 with private\nterrace and pool",
     gdApH2:"203 m² terrace with a pool, on the first floor",
     gdApP:"Open-plan living room and kitchen of 47 m², en-suite bedroom with walk-in closet of 13 m², a second bedroom of 9 m² and two bathrooms. The private terrace is 203 m² with a pool.",
@@ -618,23 +618,23 @@ const I18N = {
     sbCtaH2:"Would you like to see\nthe properties?",
     sbCtaP:"Choose the property and we will send the dossier with floor plans, areas, documents and next steps.",
     btnDossierPriv:"Request private dossier",
-    prEyebrow:"Process",
+
     prH1:"How it works",
     prStep1T:"Choose the property", prStep1P:"Select the unit in the portfolio that matches what you are looking for.",
     prStep2T:"Request the dossier", prStep2P:"Receive the private dossier with details, floor plans and available documentation.",
     prStep3T:"Book a viewing", prStep3P:"In-person viewing, call or private meeting, depending on the property.",
     prStep4T:"Decide", prStep4P:"Offer, purchase or expression of interest, with full support.",
-    prD1H:"How to request information",
+
     prD1P:"Through the contact form or WhatsApp, indicating the property and your purpose.",
-    prD2H:"How to receive the dossier",
+
     prD2P:"We send the property dossier, with floor plans, areas, features and the documents available.",
-    prD3H:"How to book a viewing",
+
     prD3P:"For properties under construction, the visit is on site, with a presentation of the project and plans.",
-    prD4H:"Support",
+
     prD4P:"We answer every question until the deed or handover.",
-    prD5H:"Interest list",
-    prD5P:"For the properties still under construction, Units C and D and Áxis Residencial, you can join the list and hear the news first.",
-    prD6H:"Construction updates",
+
+    prD5P:"For Áxis (due in April 2027) and Raízes (deed planned for 2030), join the interest list and be the first to hear the news.",
+
     prD6P:"Everyone on the list receives construction news whenever there is progress.",
     prNote:"Some specifications are presented subject to documentary confirmation. Full information on each property is provided in its dossier.",
     prCtaH2:"Start with the dossier for the property that interests you",
@@ -735,7 +735,7 @@ const I18N = {
     navSobre:"Nosotros", navProcesso:"Proceso", navContacto:"Contacto", navWa:"Hablar por WhatsApp",
     estadoPronto:"Listo para la venta", estadoConstrucao:"Entrega: fecha por confirmar", estadoLifestyle:"Algarve lifestyle",
     cardVer:"Ver detalles", cardDossier:"Recibir dossier", entregaLabel:"Entrega", entregaImediata:"Disponible",
-    ctaVisita:"Concertar visita privada",
+
     ctaWa:"Hablar por WhatsApp", ctaLista:"Unirse a la lista privada de interesados", ctaObra:"Recibir novedades de la obra",
     ctaComparar:"Comparar inmuebles", stickyDossier:"Recibir dossier",
     btnVideo:"▶ Ver vídeo", btnEnviarPedido:"Enviar solicitud",
@@ -776,7 +776,7 @@ const I18N = {
     vVistaMar:"Vistas al mar",
     shVideoEyebrow:"Vídeo",
     shPlanta:"Plano",
-    shProximoPasso:"Siguiente paso",
+
     shCom1:"Gimnasio privado equipado",
     shCom2:"Aparcamiento subterráneo privado",
     shCom3:"Puntos de carga para vehículos eléctricos",
@@ -837,7 +837,7 @@ const I18N = {
     gcFormH2:"Recibir el dossier de la Unidad C",
     gcFormNote:"Deje su contacto y le enviamos el dossier y las noticias de la obra.",
     gcSeeOther:"Ver también la Unidad D →",
-    v2Label:"Unidad C · Sal D'Ouro Coast, Canidelo", v2Wc:"Baños", v2Piso:"Planta", v2Cert:"Certificado energético", v2Fotos:"Ver todas las imágenes", v2Sala:"Salón y cocina en concepto abierto", v2Suite:"Suite con vestidor", v2Quarto:"Segundo dormitorio", v2Terr:"Terraza privada con piscina", v2Gar:"Garaje cerrado", v2Praia:"Playa de Cabedelo", v2Porto:"Centro de Oporto", v2GaiaCentro:"Centro de Gaia", v2DistNota:"Tiempos de desplazamiento indicados por el promotor.", v2Ilustr:"Imágenes ilustrativas.", v2Condo:"El edificio", v2Final:"Por confirmar", v2LabelD:"Unidad D · Sal D'Ouro Coast, Canidelo", v2Abr27:"Abril de 2027", v2Pisos:"Plantas", v2Esc2030:"Segundo semestre de 2030", v2Devesas:"Estación de Gaia-Devesas", v2Cais:"Muelle de Gaia y río Duero", v2GenTorres:"Metro General Torres", v2DistAprox:"Distancias aproximadas.", v2Fracoes:"Unidades en venta", hmVer:"Ver las 7 casas", hmVerEmp:"Ver la promoción →", hmSobre:"Conocer SWILAN →", hmG1P:"A cinco minutos a pie de la playa de Lavadores. Dos unidades T2 con terraza y piscina privadas.", hmG2P:"Edificio de 1930 rehabilitado, cerca del muelle de Gaia. Un estudio y un T1, con entrega prevista en abril de 2027.", hmG3P:"Urbanización cerrada con piscina, a unos 200 m del metro. Dos estudios y un T1, con escritura prevista para 2030.", nmGaiaC:"Unidad C", nmGaiaD:"Unidad D", nmAxisT0:"Estudio T0", nmAxisT1:"Apartamento T1", nmRaizesT0:"Estudio T0", nmRaizesT1:"Apartamento T1", hlGaiaC:"Terraza privada de 136 m² con piscina · 2 plazas de garaje", hlGaiaD:"Terraza privada de 203 m² con piscina · salón/cocina de 47 m² · 2 plazas de garaje", hlAxisT0:"Entrega prevista abril de 2027 · 32,90 m² · edificio de 1930 rehabilitado", hlAxisT1:"Entrega prevista abril de 2027 · 32,30 m² · dormitorio doble y despacho", hlRaizesT0:"2 unidades iguales · 38 m² + balcón de 4,80 m² · urbanización con piscina", hlRaizesT1:"52 m² + balcón de 4,50 m² · dormitorio doble · urbanización con piscina", flTodas:"Todas", tbH2:"Comparar las siete casas", tbCasa:"Casa", tbEmp:"Promoción", tbExterior:"Exterior", tbEntrega:"Entrega o escritura", tbPreco:"Precio", tbTerr:"Terraza con piscina", tbNota:"Venta directa, sin intermediarios. En las unidades de Gaia, la superficie indicada es la superficie bruta privada. Superficies sujetas a confirmación documental.", imSubV2:"Siete casas en Gaia y Gondomar, del estudio de 32 m² al T2 con piscina privada. Venta directa, sin intermediarios ni comisión de agencia.", sbSubV2:"Una empresa de Vila Nova de Gaia que vende directamente siete casas, en Gaia y en Gondomar.", v3Dados:"Datos de la empresa", v3Denom:"Denominación social", v3Nif:"NIF", v3Sede:"Sede", v3Email:"Email", v3Tel:"Teléfono y WhatsApp", v3VerCasas:"Ver las 7 casas →", v3VerProc:"Ver el proceso de compra →", v3FalarWa:"Hablar por WhatsApp →", v2Lista:"Unirse a la lista de interesados", v2ListaCurta:"Lista de interesados",
+    v2Label:"Unidad C · Sal D'Ouro Coast, Canidelo", v2Wc:"Baños", v2Piso:"Planta", v2Cert:"Certificado energético", v2Fotos:"Ver todas las imágenes", v2Sala:"Salón y cocina en concepto abierto", v2Suite:"Suite con vestidor", v2Quarto:"Segundo dormitorio", v2Terr:"Terraza privada con piscina", v2Gar:"Garaje cerrado", v2Praia:"Playa de Cabedelo", v2Porto:"Centro de Oporto", v2GaiaCentro:"Centro de Gaia", v2DistNota:"Tiempos de desplazamiento indicados por el promotor.", v2Ilustr:"Imágenes ilustrativas.", v2Condo:"El edificio", v2Final:"Por confirmar", v2LabelD:"Unidad D · Sal D'Ouro Coast, Canidelo", v2Abr27:"Abril de 2027", v2Pisos:"Plantas", v2Esc2030:"Segundo semestre de 2030", v2Devesas:"Estación de Gaia-Devesas", v2Cais:"Muelle de Gaia y río Duero", v2GenTorres:"Metro General Torres", v2DistAprox:"Distancias aproximadas.", v2Fracoes:"Unidades en venta", hmVer:"Ver las 7 casas", hmVerEmp:"Ver la promoción →", hmSobre:"Conocer SWILAN →", hmG1P:"A cinco minutos a pie de la playa de Lavadores. Dos unidades T2 con terraza y piscina privadas.", hmG2P:"Edificio de 1930 rehabilitado, cerca del muelle de Gaia. Un estudio y un T1, con entrega prevista en abril de 2027.", hmG3P:"Urbanización cerrada con piscina, a unos 200 m del metro. Dos estudios y un T1, con escritura prevista para 2030.", nmGaiaC:"Unidad C", nmGaiaD:"Unidad D", nmAxisT0:"Estudio T0", nmAxisT1:"Apartamento T1", nmRaizesT0:"Estudio T0", nmRaizesT1:"Apartamento T1", hlGaiaC:"Terraza privada de 136 m² con piscina · 2 plazas de garaje", hlGaiaD:"Terraza privada de 203 m² con piscina · salón/cocina de 47 m² · 2 plazas de garaje", hlAxisT0:"Entrega prevista abril de 2027 · 32,90 m² · edificio de 1930 rehabilitado", hlAxisT1:"Entrega prevista abril de 2027 · 32,30 m² · dormitorio doble y despacho", hlRaizesT0:"2 unidades iguales · 38 m² + balcón de 4,80 m² · urbanización con piscina", hlRaizesT1:"52 m² + balcón de 4,50 m² · dormitorio doble · urbanización con piscina", flTodas:"Todas", tbH2:"Comparar las siete casas", tbCasa:"Casa", tbEmp:"Promoción", tbExterior:"Exterior", tbEntrega:"Entrega o escritura", tbPreco:"Precio", tbTerr:"Terraza con piscina", tbNota:"Venta directa, sin intermediarios. En las unidades de Gaia, la superficie indicada es la superficie bruta privada. Superficies sujetas a confirmación documental.", imSubV2:"Siete casas en Gaia y Gondomar, del estudio de 32 m² al T2 con piscina privada. Venta directa, sin intermediarios ni comisión de agencia.", sbSubV2:"Una empresa de Vila Nova de Gaia que vende directamente siete casas, en Gaia y en Gondomar.", v3Dados:"Datos de la empresa", v3Denom:"Denominación social", v3Nif:"NIF", v3Sede:"Sede", v3Email:"Email", v3Tel:"Teléfono y WhatsApp", v3VerCasas:"Ver las 7 casas →", v3VerProc:"Ver el proceso de compra →", v3FalarWa:"Hablar por WhatsApp →", v2Lista:"Unirse a la lista de interesados", v2ListaCurta:"Lista de interesados", prSubV2:"Del primer contacto a la escritura: lo que ocurre en cada paso y lo que cambia de casa a casa.", prCasaH2:"Depende de la casa", prGaiaH3:"Unidades C y D, en Gaia", prGaiaP:"En obra, con fecha de entrega por confirmar. Pida el dossier y reserve la visita a la obra.", prVerGaia:"Ver las unidades C y D →", prVerAxis:"Ver Áxis →", prVerRaizes:"Ver Raízes →",
     gdH1:"T2 con terraza\ny piscina privadas",
     gdApH2:"203 m² de terraza con piscina, en la primera planta",
     gdApP:"Salón y cocina abiertos de 47 m², suite con vestidor de 13 m², un segundo dormitorio de 9 m² y dos baños. La terraza privada tiene 203 m² y piscina.",
@@ -949,23 +949,23 @@ const I18N = {
     sbCtaH2:"¿Quiere conocer\nlos inmuebles?",
     sbCtaP:"Elija el inmueble y le enviamos el dossier con planos, superficies, documentación y los siguientes pasos.",
     btnDossierPriv:"Recibir dossier privado",
-    prEyebrow:"Proceso",
+
     prH1:"Cómo funciona",
     prStep1T:"Elija el inmueble", prStep1P:"Seleccione en el portafolio la unidad que corresponde a lo que busca.",
     prStep2T:"Solicite el dossier", prStep2P:"Reciba el dossier privado con detalles, planos y documentación disponible.",
     prStep3T:"Concierte una visita", prStep3P:"Visita presencial, llamada o reunión privada, según el inmueble.",
     prStep4T:"Decida", prStep4P:"Oferta, compra o manifestación de interés, con acompañamiento.",
-    prD1H:"Cómo pedir información",
+
     prD1P:"A través del formulario de contacto o por WhatsApp, indicando el inmueble de su interés y su objetivo.",
-    prD2H:"Cómo recibir el dossier",
+
     prD2P:"Enviamos el dossier del inmueble, con planos, superficies, características y la documentación disponible.",
-    prD3H:"Cómo concertar una visita",
+
     prD3P:"En las obras en curso, la visita es al terreno, con presentación del proyecto y de los planos.",
-    prD4H:"Acompañamiento",
+
     prD4P:"Respondemos a todas las preguntas hasta la escritura o la entrega.",
-    prD5H:"Lista de interesados",
-    prD5P:"Para los inmuebles aún en obra, las Unidades C y D y el Áxis Residencial, puede entrar en la lista y recibir primero las novedades.",
-    prD6H:"Novedades de la obra",
+
+    prD5P:"En Áxis (entrega prevista en abril de 2027) y Raízes (escritura prevista para 2030), únase a la lista de interesados y reciba primero las novedades.",
+
     prD6P:"Quien está en la lista recibe noticias de la obra cada vez que hay avances.",
     prNote:"Algunas características se presentan sujetas a confirmación documental. La información completa de cada inmueble se facilita en su dossier.",
     prCtaH2:"Empiece por el dossier del inmueble que le interesa",
