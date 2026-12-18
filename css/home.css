@@ -17,6 +17,9 @@
 .grupo .pcard-name{font-size:1.75rem;}
 .grupo .pcard-highlight{font-size:.95rem;}
 .grupo .pcard-media{aspect-ratio:16/10;}
+/* Computador: os cartoes de cima das 3 colunas partilham uma linha da grelha, e os de baixo outra,
+   para ficarem com a mesma altura mesmo quando um texto ocupa mais linhas (ex.: ingles). */
+@media(min-width:1001px){.grupos{grid-template-rows:auto auto auto;}.grupo{grid-row:span 3;}.grupo .portfolio-grid{display:contents;}}
 @media(max-width:1000px){.grupos{grid-template-columns:1fr;grid-template-rows:none;row-gap:3rem;}.grupo{grid-row:auto;grid-template-rows:none;}.grupo .portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:640px){.casas{padding:3.2rem 1.25rem 3rem;}.grupo .portfolio-grid{grid-template-columns:1fr;}}
 
