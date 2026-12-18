@@ -1,0 +1,45 @@
+/* Pagina Sobre (dez/2026). Usa tambem css/imovel.css (body.v2, botoes, aviso de cookies). */
+.sb-topo{max-width:1360px;margin:0 auto;padding:8.5rem 2rem 2rem;}
+.sb-topo h1{font-size:clamp(2.6rem,5vw,4.2rem);line-height:1.05;}
+.sb-topo p{font-size:1.15rem;line-height:1.6;color:rgba(14,28,43,.75);margin-top:1rem;max-width:56ch;}
+
+/* Fundadora */
+.sb-fund{max-width:1360px;margin:0 auto;padding:2rem 2rem 4.5rem;display:grid;grid-template-columns:440px minmax(0,1fr);gap:4.5rem;align-items:center;}
+.sb-fund img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;}
+.sb-fund h2{font-size:clamp(1.9rem,3vw,2.7rem);line-height:1.2;}
+.sb-fund p{font-size:1.08rem;line-height:1.8;color:rgba(14,28,43,.78);margin-top:1.1rem;max-width:56ch;}
+.sb-fund .assin{margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(14,28,43,.12);display:flex;align-items:baseline;gap:1.2rem;}
+.sb-fund .assin b{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.6rem;}
+.sb-fund .assin span{font-size:.85rem;color:rgba(14,28,43,.6);}
+@media(max-width:900px){.sb-fund{grid-template-columns:1fr;gap:2rem;padding:1rem 1.25rem 3.5rem;}.sb-fund img{max-width:360px;}.sb-topo{padding:7rem 1.25rem 1.5rem;}}
+
+/* Como trabalhamos: 3 linhas (titulo a esquerda, texto e ligacao a direita) */
+.sb-como{background:var(--sand);}
+.sb-como .in{max-width:1360px;margin:0 auto;padding:4.5rem 2rem;}
+.sb-como h2{font-size:clamp(2rem,3.4vw,2.9rem);}
+.linha{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:3rem;padding:2rem 0;border-top:1px solid rgba(14,28,43,.14);}
+.sb-como h2 + .linha{margin-top:1.8rem;}
+.linha h3{font-size:1.9rem;line-height:1.15;}
+.linha p{font-size:1.05rem;line-height:1.75;color:rgba(14,28,43,.78);}
+.linha p + p{margin-top:.5rem;}
+.linha a{display:inline-block;margin-top:1rem;font-size:.92rem;color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:.15rem;}
+@media(max-width:760px){.linha{grid-template-columns:1fr;gap:.8rem;}.sb-como .in{padding:3.5rem 1.25rem;}}
+
+/* Dados da empresa */
+.sb-dados{max-width:1360px;margin:0 auto;padding:4.5rem 2rem;}
+.sb-dados h2{font-size:clamp(1.9rem,3vw,2.5rem);}
+.sb-dados dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:0 2.2rem;margin-top:1.6rem;}
+.sb-dados dl div{padding:1.1rem 0;border-top:1px solid var(--line);}
+.sb-dados dt{font-size:.8rem;letter-spacing:.04em;color:rgba(14,28,43,.55);}
+.sb-dados dd{margin:.35rem 0 0;font-size:1.05rem;line-height:1.5;color:var(--navy);}
+.sb-dados dd a{border-bottom:1px solid var(--gold);}
+@media(max-width:640px){.sb-dados{padding:3.5rem 1.25rem;}}
+
+/* Fecho (igual ao do portfolio) */
+.fecho{background:var(--navy);}
+.fecho .in{max-width:1360px;margin:0 auto;padding:4rem 2rem;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:2rem 3rem;}
+.fecho h2{color:var(--cream);font-size:clamp(1.9rem,3vw,2.6rem);line-height:1.15;max-width:20ch;}
+.fecho p{color:rgba(247,243,236,.7);font-size:1.05rem;line-height:1.7;margin-top:1rem;max-width:48ch;}
+.fecho .acoes{display:flex;flex-wrap:wrap;gap:.7rem;}
+.fecho .btn-claro svg{margin-right:.45rem;vertical-align:-3px;}
+@media(max-width:640px){.fecho .in{padding:3.5rem 1.25rem;}}

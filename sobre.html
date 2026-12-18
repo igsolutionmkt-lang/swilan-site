@@ -41,93 +41,65 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/imovel.css"/>
+  <link rel="stylesheet" href="css/sobre.css"/>
 </head>
-<body data-page="sobre">
+<body data-page="sobre" class="v2">
   <nav id="nav"></nav>
 
-  <!-- HERO -->
-  <section class="page-hero" style="min-height:70svh;">
-    <img src="assets/gaia-d.jpg" alt="SWILAN — Portfólio Imobiliário Privado" loading="eager" fetchpriority="high"/>
-    <div class="overlay"></div>
-    <div class="hero-content">
-      <p class="eyebrow" style="color:var(--gold);" data-i18n="sbTag">A empresa</p>
-      <h1>SWILAN</h1>
-      <p class="sub" data-i18n="sbHeroSub">Imóveis à venda em Vila Nova de Gaia</p>
+  <header class="sb-topo">
+    <h1>SWILAN</h1>
+    <p data-i18n="sbSubV2">Uma empresa de Vila Nova de Gaia que vende diretamente sete casas, em Gaia e em Gondomar.</p>
+  </header>
+
+  <section class="sb-fund">
+    <img src="assets/proprietaria.jpg" data-i18n-alt="sbPropAlt" alt="Swilan Cuénod, fundadora da SWILAN" width="972" height="1215" loading="eager" decoding="async"/>
+    <div>
+      <h2 data-i18n="sbQuemH2">A SWILAN vende diretamente um pequeno número de imóveis em Vila Nova de Gaia e Gondomar.</h2>
+      <p data-i18n="sbQuemP">Trabalhamos com poucos imóveis de cada vez, para conhecer bem cada um e responder com detalhe a quem pergunta.</p>
+      <p data-i18n="sbP3P">Fala diretamente com quem acompanha a venda, sem cadeias de intermediários.</p>
+      <div class="assin"><b data-i18n="sbPropAssin">Swilan Cuénod</b><span data-i18n="sbPropCargo">Fundadora</span></div>
     </div>
   </section>
 
-  <!-- QUEM SOMOS -->
-  <section class="section">
-    <div class="section-inner">
-      <div class="about-split about-split--retrato reveal">
-        <img src="assets/proprietaria.jpg" data-i18n-alt="sbPropAlt" alt="Swilan Cuénod, fundadora da SWILAN" width="972" height="1215" loading="lazy" decoding="async">
-        <div class="text">
-          <span class="eyebrow" data-i18n="sbQuemEyebrow">Quem somos</span>
-          <h2 data-i18n="sbQuemH2">A SWILAN vende diretamente um pequeno número de imóveis em Vila Nova de Gaia e Gondomar.</h2>
-          <p data-i18n="sbQuemP">Trabalhamos com poucos imóveis de cada vez, para conhecer bem cada um e responder com detalhe a quem pergunta.</p>
-          <span class="gold-line" style="margin:2rem 0 1.2rem;"></span>
-          <p class="founder-nome" data-i18n="sbPropAssin">Swilan Cuénod</p>
-          <p class="eyebrow" style="margin:.3rem 0 0;" data-i18n="sbPropCargo">Fundadora</p>
-        </div>
+  <section class="sb-como">
+    <div class="in">
+      <h2 data-i18n="sbDefH2">Como trabalhamos</h2>
+      <div class="linha">
+        <h3 data-i18n="sbP1H">Poucos imóveis</h3>
+        <div><p data-i18n="sbP1P">Poucos imóveis, mostrados com detalhe, em vez de dezenas de anúncios.</p><p data-i18n="sbP2P">Escolhemos pela localização, pela construção e pelo espaço que cada casa oferece.</p><a href="imoveis.html" data-i18n="v3VerCasas">Ver as 7 casas →</a></div>
+      </div>
+      <div class="linha">
+        <h3 data-i18n="sbP6H">Venda direta</h3>
+        <div><p data-i18n="sbP6P">Negocia diretamente com o vendedor, com acompanhamento até ao fim.</p><a id="sb-wa" href="#" target="_blank" rel="noopener" data-i18n="v3FalarWa">Falar no WhatsApp →</a></div>
+      </div>
+      <div class="linha">
+        <h3 data-i18n="sbP4H">Dossier documentado</h3>
+        <div><p data-i18n="sbP4P">Plantas, áreas, características técnicas e documentos reunidos num dossier por imóvel.</p><p data-i18n="sbP5P">Do primeiro contacto à escritura, sabe sempre em que ponto está.</p><a href="processo.html" data-i18n="v3VerProc">Ver o processo de compra →</a></div>
       </div>
     </div>
   </section>
 
-  <!-- PILARES -->
-  <section class="section section--dark">
-    <div class="section-inner">
-      <div class="section-title reveal" style="text-align:center;">
-        <span class="eyebrow" data-i18n="sbDefEyebrow">O que nos define</span>
-        <h2 style="color:var(--cream);" data-i18n="sbDefH2">Como trabalhamos</h2>
-        <span class="gold-line"></span>
-      </div>
-      <div class="cols-3">
-        <div class="moment reveal">
-          <h3 style="color:var(--cream);" data-i18n="sbP1H">Poucos imóveis</h3>
-          <p data-i18n="sbP1P">Poucos imóveis, mostrados com detalhe, em vez de dezenas de anúncios.</p>
-        </div>
-        <div class="moment reveal" style="transition-delay:.1s">
-          <h3 style="color:var(--cream);" data-i18n="sbP2H">Imóveis selecionados</h3>
-          <p data-i18n="sbP2P">Escolhemos pela localização, pela construção e pelo espaço que cada casa oferece.</p>
-        </div>
-        <div class="moment reveal" style="transition-delay:.2s">
-          <h3 style="color:var(--cream);" data-i18n="sbP3H">Fala com quem vende</h3>
-          <p data-i18n="sbP3P">Fala diretamente com quem acompanha a venda, sem cadeias de intermediários.</p>
-        </div>
-        <div class="moment reveal">
-          <h3 style="color:var(--cream);" data-i18n="sbP4H">Dossier documentado</h3>
-          <p data-i18n="sbP4P">Plantas, áreas, características técnicas e documentos reunidos num dossier por imóvel.</p>
-        </div>
-        <div class="moment reveal" style="transition-delay:.1s">
-          <h3 style="color:var(--cream);" data-i18n="sbP5H">Processo claro e acompanhado</h3>
-          <p data-i18n="sbP5P">Do primeiro contacto à escritura, sabe sempre em que ponto está.</p>
-        </div>
-        <div class="moment reveal" style="transition-delay:.2s">
-          <h3 style="color:var(--cream);" data-i18n="sbP6H">Venda direta</h3>
-          <p data-i18n="sbP6P">Negocia diretamente com o vendedor, com acompanhamento até ao fim.</p>
-        </div>
-      </div>
-    </div>
+  <section class="sb-dados">
+    <h2 data-i18n="v3Dados">Dados da empresa</h2>
+    <dl>
+      <div><dt data-i18n="v3Denom">Denominação</dt><dd>SWILAN CUÉNOD — Empreendimentos Imobiliários, Unipessoal Lda</dd></div>
+      <div><dt data-i18n="v3Nif">NIF</dt><dd>518637891</dd></div>
+      <div><dt data-i18n="v3Sede">Sede</dt><dd>R. da Pedra do Cão 440, 5.º andar<br/>4400-396 Canidelo, Vila Nova de Gaia</dd></div>
+      <div><dt data-i18n="v3Email">Email</dt><dd><a href="mailto:geral@swilan.com">geral@swilan.com</a></dd></div>
+      <div><dt data-i18n="v3Tel">Telefone e WhatsApp</dt><dd><a id="sb-wa2" href="#" target="_blank" rel="noopener">+351 918 536 823</a></dd></div>
+    </dl>
   </section>
 
-  <!-- EMPRESA / DADOS -->
-  <section class="section" style="background:var(--sand);padding:4rem 2rem;">
-    <div class="section-inner" style="max-width:680px;text-align:center;">
-      <div class="reveal">
-        <span class="eyebrow" data-i18n="shProximoPasso">Próximo passo</span>
-        <h2 data-i18n="sbCtaH2" style="font-size:clamp(1.8rem,3.2vw,2.6rem);line-height:1.2;
-                   margin:.8rem 0 1.2rem;">Quer conhecer<br/>os imóveis?</h2>
-        <p data-i18n="sbCtaP" style="opacity:.68;line-height:1.8;font-size:.95rem;
-                  max-width:520px;margin:0 auto 2rem;">Escolha o imóvel e enviamos o dossier com plantas, áreas, documentação e os passos seguintes.</p>
-        <div class="btn-row" style="justify-content:center;">
-          <a href="dossier.html" class="btn btn-gold" data-i18n="btnDossierPriv">Receber dossier privado</a>
-          <a href="imoveis.html" class="btn btn-outline" data-i18n="ctaPortfolio">Ver portfólio</a>
-        </div>
-        <p style="margin-top:2rem;font-size:.72rem;opacity:.38;
-                  letter-spacing:.06em;">
-          NIF 518637891 · Empreendimentos Imobiliários, Unipessoal Lda
-          · 4400-396 Canidelo, V. N. Gaia
-        </p>
+  <section class="fecho">
+    <div class="in">
+      <div>
+        <h2 data-i18n="sbCtaH2">Quer conhecer<br/>os imóveis?</h2>
+        <p data-i18n="sbCtaP">Escolha o imóvel e enviamos o dossier com plantas, áreas, documentação e os passos seguintes.</p>
+      </div>
+      <div class="acoes">
+        <a href="dossier.html" class="btn btn-gold" data-i18n="btnDossierPriv">Receber dossier privado</a>
+        <a id="cta-wa" href="#" target="_blank" rel="noopener" class="btn btn-claro"><svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.526 5.845L.057 23.886l6.187-1.452A11.946 11.946 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.81 9.81 0 01-5.007-1.372l-.36-.213-3.672.862.877-3.581-.234-.369A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg><span data-i18n="ctaWa">Falar no WhatsApp</span></a>
       </div>
     </div>
   </section>
@@ -139,6 +111,12 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
   <script src="js/animations.js" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const u = waUrl(t('waIndex'));
+      ['sb-wa', 'sb-wa2', 'cta-wa'].forEach(id => { const el = document.getElementById(id); if (el) el.href = u; });
+    });
+  </script>
   <script data-goatcounter="https://swilan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
