@@ -34,9 +34,9 @@
   // ── Blocos editoriais: parallax subtil na imagem de fundo ──
   document.querySelectorAll('.editorial-img').forEach(function (img) {
     gsap.fromTo(img,
-      { backgroundPosition: 'center 38%' },
+      { backgroundPosition: 'right 38%' },
       {
-        backgroundPosition: 'center 62%', ease: 'none',
+        backgroundPosition: 'right 62%', ease: 'none',
         scrollTrigger: { trigger: img, start: 'top bottom', end: 'bottom top', scrub: true }
       }
     );

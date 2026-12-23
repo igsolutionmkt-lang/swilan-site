@@ -36,6 +36,8 @@
 @media(max-width:640px){
   .emp .in{padding:3.2rem 1.25rem;}
   .emp .portfolio-grid{grid-template-columns:1fr;}
+  .tab-cd td{white-space:normal;}
+  .tab-cd th,.tab-cd td{padding-right:.4rem;}
   .factos{grid-template-columns:1fr 1fr 1fr;}
   .factos li{padding-right:.8rem;}
   .factos li + li{padding-left:.8rem;}
@@ -44,7 +46,7 @@
 /* Gondomar: imagens, plantas e zona */
 .gm-imgs .in{max-width:1360px;margin:0 auto;padding:3.5rem 2rem 0;}
 .gm-imgs .faixa{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;}
-.gm-imgs img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;}
+.gm-imgs img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:right bottom;display:block;}
 .gm-imgs .nota,.gm-plantas .nota{font-size:.82rem;color:rgba(14,28,43,.6);margin-top:.8rem;}
 .gm-plantas .in{max-width:1360px;margin:0 auto;padding:4rem 2rem;}
 .gm-plantas h2,.gm-zona h2{font-size:clamp(2rem,3.2vw,2.7rem);line-height:1.1;}

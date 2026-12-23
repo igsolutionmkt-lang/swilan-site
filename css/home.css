@@ -25,6 +25,7 @@
 
 /* Destaque: terraco com piscina */
 .destaque .stats-row{display:flex;gap:3rem;grid-template-columns:none;}
+@media(max-width:400px){.destaque .stats-row{gap:1.5rem;}}
 .destaque .stat-item .l{white-space:nowrap;}
 
 /* Quem vende */

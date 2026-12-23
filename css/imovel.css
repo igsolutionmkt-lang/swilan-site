@@ -31,7 +31,7 @@ body.v2 h1, body.v2 h2, body.v2 h3 { font-weight: 400; }
 .mosaico{max-width:1200px;margin:2.2rem auto 0;padding:0 2rem;display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:8px;}
 .mosaico button{position:relative;padding:0;border:0;cursor:zoom-in;overflow:hidden;background:var(--sand);}
 .mosaico button:first-child{grid-row:1 / span 2;}
-.mosaico img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.mosaico img{width:100%;height:100%;object-fit:cover;object-position:right bottom;transition:transform .5s ease;}
 .mosaico button:hover img{transform:scale(1.03);}
 .mosaico .mais{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(14,28,43,.55);color:var(--cream);font-size:.78rem;letter-spacing:.08em;}
 .nota-img{max-width:1200px;margin:.6rem auto 0;padding:0 2rem;text-align:right;font-size:.72rem;color:rgba(14,28,43,.5);}
